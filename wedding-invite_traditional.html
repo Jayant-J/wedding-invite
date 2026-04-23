@@ -1,0 +1,3823 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>
+    (function () {
+      try {
+        var t = new URLSearchParams(window.location.search).get('type');
+        var ujFirst = t != null && String(t).trim().toLowerCase() === 'uj';
+        if (ujFirst) document.documentElement.setAttribute('data-name-order', 'uj');
+        else document.documentElement.removeAttribute('data-name-order');
+      } catch (e) {
+        try { document.documentElement.removeAttribute('data-name-order'); } catch (x) { /* ignore */ }
+      }
+    })();
+  </script>
+  <title>Jayant & Ujjwala — Wedding Invitation</title>
+  <link rel="icon" href="icons/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="icons/favicon.png">
+  <meta name="description"
+    content="Join Jayant and Ujjwala for wedding celebrations, 5, 6 & 7 May 2026 in Batabari, West Bengal. Shubh Vivah — all are welcome.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Jayant & Ujjwala — Wedding Invitation">
+  <meta property="og:description"
+    content="Wedding festivities 5, 6 & 7 May 2026 · Batabari, West Bengal. Your blessings are their greatest treasure.">
+  <meta property="og:locale" content="en_IN">
+  <!-- Social crawlers (Slack, WhatsApp, iMessage) need full https URLs — relative paths are ignored. Match your real Netlify hostname. -->
+  <meta property="og:url" content="https://ujwallalove-test.netlify.app/">
+  <meta property="og:site_name" content="Jayant & Ujjwala — Wedding">
+  <meta property="og:image" content="https://ujwallalove-test.netlify.app/icons/favicon.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:secure_url" content="https://ujwallalove-test.netlify.app/icons/favicon.png">
+  <meta property="og:image:alt" content="Jayant & Ujjwala wedding invitation">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Jayant & Ujjwala — Wedding Invitation">
+  <meta name="twitter:description" content="Wedding festivities 5, 6 & 7 May 2026 · Batabari, West Bengal.">
+  <meta name="twitter:image" content="https://ujwallalove-test.netlify.app/icons/favicon.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "Jayant & Ujjwala — Wedding Celebrations",
+    "description": "Wedding festivities 5, 6 & 7 May 2026 in Batabari, West Bengal. Shubh Vivah — all are welcome.",
+    "startDate": "2026-05-05T00:00:00+05:30",
+    "endDate": "2026-05-08T00:00:00+05:30",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "Selva Resort & Spa",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Batabari",
+        "addressRegion": "West Bengal",
+        "addressCountry": "IN"
+      }
+    },
+    "image": ["https://ujwallalove.netlify.app/icons/favicon.png"],
+    "url": "https://ujwallalove.netlify.app/"
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" href="fonts/AMS-Indu.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="images/carousel/image1.webp" as="image" type="image/webp" fetchpriority="high">
+  <link rel="preload" href="images/carousel/image2.webp" as="image" type="image/webp">
+  <link rel="preload" href="images/carousel/image3.webp" as="image" type="image/webp">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Amita:wght@400;700&family=Tiro+Devanagari+Hindi:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Cinzel:wght@400;500;600&family=Noto+Sans+Devanagari:wght@300;400;500;600&family=Great+Vibes&display=swap"
+    rel="stylesheet">
+  <style>
+    :root {
+      --saffron: #E8631A;
+      --turmeric: #F0A500;
+      --gold: #C9922A;
+      --gold-lt: #E8C068;
+      --crimson: #9B1C2E;
+      --maroon: #7A1530;
+      --rose: #D4526A;
+      --blush: #F2C4CE;
+      --ivory: #FDF5E8;
+      --cream: #FAF0D0;
+      --parchment: #F5E6C0;
+      --teal: #1A7A6E;
+      --text-dark: #2B1510;
+      --text-mid: #5C3020;
+      --text-lt: #8B5E42;
+      /* Optional couple photo as a faint “watermark” inside each event card (path relative to this HTML file). Use none until you add an image. */
+      --event-watermark-image: none;
+      --event-watermark-opacity: 0.13;
+      /*
+        Hindi display type: local AMS Indu from fonts/AMS-Indu.ttf, then web fonts for fallback.
+        Some free TTFs omit full Devanagari cmap — missing glyphs still render via Tiro/Noto/Amita.
+      */
+      --font-hindi-names: 'AMS Indu', 'Amita', 'Tiro Devanagari Hindi', cursive;
+      /* Paragraphs / labels: Cinzel has no Devanagari — without this, Hindi falls back to system UI fonts. */
+      --font-hindi-text: 'Tiro Devanagari Hindi', 'Noto Sans Devanagari', serif;
+    }
+
+    @font-face {
+      font-family: 'AMS Indu';
+      font-style: normal;
+      font-weight: 400;
+      font-display: swap;
+      src: url('fonts/AMS-Indu.ttf') format('truetype');
+    }
+
+    @font-face {
+      font-family: 'AMS Indu';
+      font-style: normal;
+      font-weight: 700;
+      font-display: swap;
+      src: url('fonts/AMS-Indu.ttf') format('truetype');
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Libre Baskerville', serif;
+      background: var(--parchment);
+      color: var(--text-dark);
+      overflow-x: hidden;
+    }
+
+    body.hindi-mode {
+      font-family: 'AMS Indu', 'Tiro Devanagari Hindi', 'Noto Sans Devanagari', serif;
+    }
+
+    body.hindi-mode .hero-tagline {
+      font-family: var(--font-hindi-text);
+      letter-spacing: normal;
+      text-transform: none;
+      font-size: clamp(0.78rem, 1.9vw, 1.08rem);
+    }
+
+    /* Devanagari: drop wide letter-spacing & forced uppercase on labeled UI */
+    body.hindi-mode .hero-names,
+    body.hindi-mode .hero-amp,
+    body.hindi-mode .hero-date,
+    body.hindi-mode .hero-hashtag,
+    body.hindi-mode .cta-btn,
+    body.hindi-mode .countdown-label,
+    body.hindi-mode .section-tag,
+    body.hindi-mode .section-title,
+    body.hindi-mode .invite-shubh,
+    body.hindi-mode .event-name,
+    body.hindi-mode .event-dress-label,
+    body.hindi-mode .event-dress,
+    body.hindi-mode .venue-name,
+    body.hindi-mode .venue-sub,
+    body.hindi-mode .venue-fact-label,
+    body.hindi-mode .venue-address,
+    body.hindi-mode .closing-sub,
+    body.hindi-mode .closing-names,
+    body.hindi-mode .cd-section-label,
+    body.hindi-mode .cd-wedding-date,
+    body.hindi-mode .events-scratch-hint,
+    body.hindi-mode footer p {
+      letter-spacing: normal;
+    }
+
+    body.hindi-mode .hero-amp {
+      font-family: var(--font-hindi-names);
+      font-weight: 400;
+    }
+
+    body.hindi-mode .hero-date {
+      font-family: var(--font-hindi-text);
+    }
+
+    body.hindi-mode .hero-amp,
+    body.hindi-mode .cta-btn,
+    body.hindi-mode .section-tag,
+    body.hindi-mode .cd-section-label,
+    body.hindi-mode .event-dress-label,
+    body.hindi-mode .venue-fact-label {
+      text-transform: none;
+    }
+
+    /* Display names: AMS Indu when glyphs exist, else Amita + Tiro */
+    body.hindi-mode .hero-names,
+    body.hindi-mode .closing-names {
+      font-family: var(--font-hindi-names);
+      font-weight: 400;
+      font-synthesis: none;
+    }
+
+    /*
+      Everywhere else, Latin-only families (Cinzel, Libre Baskerville, Great Vibes) were still
+      winning over body — Hindi fell back to the system UI font. Force a Devanagari stack.
+    */
+    body.hindi-mode .hero-subtitle,
+    body.hindi-mode .section-tag,
+    body.hindi-mode .section-title,
+    body.hindi-mode .invite-shubh,
+    body.hindi-mode .invite-body,
+    body.hindi-mode .invite-highlight,
+    body.hindi-mode .cta-btn,
+    body.hindi-mode .countdown-num,
+    body.hindi-mode .countdown-label,
+    body.hindi-mode .countdown-sep,
+    body.hindi-mode .event-name,
+    body.hindi-mode .event-date,
+    body.hindi-mode .event-dress-label,
+    body.hindi-mode .event-dress,
+    body.hindi-mode .venue-name,
+    body.hindi-mode .venue-sub,
+    body.hindi-mode .venue-description,
+    body.hindi-mode .venue-fact-label,
+    body.hindi-mode .venue-address,
+    body.hindi-mode .cd-section-label,
+    body.hindi-mode .cd-wedding-date,
+    body.hindi-mode .events-scratch-hint,
+    body.hindi-mode .closing-quote,
+    body.hindi-mode .closing-sub,
+    body.hindi-mode footer p {
+      font-family: var(--font-hindi-text);
+    }
+
+    body.hindi-mode .hero-subtitle,
+    body.hindi-mode .invite-body,
+    body.hindi-mode .venue-description,
+    body.hindi-mode .events-scratch-hint,
+    body.hindi-mode .closing-quote,
+    body.hindi-mode .event-date {
+      font-style: normal;
+    }
+
+    ::-webkit-scrollbar {
+      width: 5px
+    }
+
+    ::-webkit-scrollbar-track {
+      background: var(--cream)
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: var(--gold);
+      border-radius: 3px
+    }
+
+    .visually-hidden {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    /* LANGUAGE TOGGLE — pill / capsule (cream track + gold selected chip) */
+    #lang-toggle {
+      position: fixed;
+      top: 1rem;
+      right: 1rem;
+      z-index: 999;
+      display: flex;
+      align-items: stretch;
+      background: #FDF8EE;
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(201, 146, 42, 0.42);
+      border-radius: 999px;
+      padding: 4px;
+      box-shadow: 0 2px 16px rgba(74, 40, 20, 0.08), 0 1px 0 rgba(255, 255, 255, 0.65) inset;
+    }
+
+    .lang-btn {
+      font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      padding: 0.48rem 1.05rem;
+      min-width: 3.15rem;
+      border: none;
+      border-radius: 999px;
+      background: transparent;
+      color: #5c4a42;
+      cursor: pointer;
+      transition: background 0.25s ease, color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    #btn-hi {
+      letter-spacing: normal;
+      font-weight: 500;
+    }
+
+    .lang-btn.active {
+      background: linear-gradient(165deg, #E0C878, #C9922A);
+      color: #fff;
+      box-shadow: 0 2px 10px rgba(201, 146, 42, 0.38);
+    }
+
+    .lang-btn:focus-visible {
+      outline: 2px solid var(--gold-lt);
+      outline-offset: 3px;
+    }
+
+    /* Background music — audio/bg.mp3 (control always visible so guests can start/unmute if autoplay is blocked) */
+    #music-control {
+      position: fixed;
+      left: 1rem;
+      bottom: max(1rem, env(safe-area-inset-bottom, 0px));
+      z-index: 999;
+      visibility: hidden;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.35s ease, visibility 0.35s ease;
+    }
+
+    #music-control.music-control-revealed {
+      visibility: visible;
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      #music-control {
+        transition: none;
+      }
+    }
+
+    .music-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 2.75rem;
+      height: 2.75rem;
+      padding: 0;
+      border: 2px solid transparent;
+      border-radius: 999px;
+      background:
+        linear-gradient(180deg, #FDF8EE 0%, #FAF0D8 100%) padding-box,
+        linear-gradient(145deg, #F0D78C 0%, #C9922A 42%, #E8631A 88%, #E8C068 100%) border-box;
+      backdrop-filter: blur(12px);
+      color: #5c4a42;
+      cursor: pointer;
+      box-shadow: 0 2px 16px rgba(74, 40, 20, 0.08), 0 1px 0 rgba(255, 255, 255, 0.65) inset;
+      transition: filter 0.25s ease, color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .music-btn:hover {
+      color: #3d3028;
+      filter: brightness(1.05);
+    }
+
+    /* Audible (playing + unmuted): gold chip + music_play.gif + gentle float */
+    .music-btn.sound-on {
+      background:
+        linear-gradient(165deg, #E8D078 0%, #E0C878 40%, #C9922A 100%) padding-box,
+        linear-gradient(215deg, #FFF8E8 0%, #F0A500 38%, #C9922A 72%, #7A1530 100%) border-box;
+      color: #fff;
+      box-shadow: 0 2px 12px rgba(201, 146, 42, 0.35);
+      animation: musicControlFloat 2.8s ease-in-out infinite;
+    }
+
+    .music-btn.sound-on:hover {
+      filter: brightness(1.06);
+    }
+
+    .music-btn.sound-on .music-icon-on {
+      display: block;
+    }
+
+    .music-btn.sound-on .music-icon-muted {
+      display: none;
+    }
+
+    /* Muted or not started: default cream + speaker with slash */
+    .music-btn.music-muted .music-icon-on {
+      display: none;
+    }
+
+    .music-btn.music-muted .music-icon-muted {
+      display: block;
+    }
+
+    .music-btn .music-icon-on,
+    .music-btn .music-icon-muted {
+      flex-shrink: 0;
+    }
+
+    .music-btn .music-icon-muted {
+      width: 20px;
+      height: 20px;
+    }
+
+    .music-btn .music-icon-on {
+      width: 26px;
+      height: 26px;
+      object-fit: cover;
+      object-position: center;
+      border-radius: 50%;
+      display: block;
+      pointer-events: none;
+    }
+
+    .music-btn.sound-on .music-icon-on {
+      mix-blend-mode: multiply;
+      opacity: 0.96;
+    }
+
+    @keyframes musicControlFloat {
+
+      0%,
+      100% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(-4px);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .music-btn.sound-on {
+        animation: none;
+      }
+    }
+
+    .music-btn:focus-visible {
+      outline: 2px solid var(--gold-lt);
+      outline-offset: 3px;
+    }
+
+    .cta-btn:focus-visible {
+      outline: 2px solid var(--crimson);
+      outline-offset: 4px;
+    }
+
+    .scratch-wrapper:focus-within {
+      outline: 2px solid rgba(232, 192, 104, 0.95);
+      outline-offset: 3px;
+      border-radius: 2px;
+    }
+
+    .scratch-canvas:focus-visible {
+      outline: 2px solid rgba(232, 192, 104, 0.95);
+      outline-offset: 2px;
+    }
+
+    /* HERO */
+    #hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      background: radial-gradient(ellipse at 50% 60%, #4A0E1A 0%, #2B0810 55%, #1A0508 100%);
+    }
+
+    #hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image: repeating-linear-gradient(0deg, transparent 0, transparent 18px, rgba(201, 146, 42, 0.055) 18px, rgba(201, 146, 42, 0.055) 19px), repeating-linear-gradient(90deg, transparent 0, transparent 18px, rgba(201, 146, 42, 0.055) 18px, rgba(201, 146, 42, 0.055) 19px);
+      pointer-events: none;
+    }
+
+    .hero-petals {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    .petal {
+      position: absolute;
+      animation: floatPetal linear infinite;
+      will-change: transform;
+    }
+
+    @keyframes floatPetal {
+      0% {
+        transform: translateY(-40px) rotate(0deg);
+        opacity: 0
+      }
+
+      8% {
+        opacity: 0.7
+      }
+
+      92% {
+        opacity: 0.5
+      }
+
+      100% {
+        transform: translateY(105vh) rotate(400deg);
+        opacity: 0
+      }
+    }
+
+    .hero-glow {
+      position: absolute;
+      width: 800px;
+      height: 800px;
+      border-radius: 50%;
+      background: radial-gradient(ellipse, rgba(232, 99, 26, 0.13) 0%, rgba(201, 146, 42, 0.08) 30%, transparent 70%);
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      pointer-events: none;
+      animation: glowPulse 5s ease-in-out infinite;
+    }
+
+    @keyframes glowPulse {
+
+      0%,
+      100% {
+        transform: translate(-50%, -50%) scale(1);
+        opacity: 0.7
+      }
+
+      50% {
+        transform: translate(-50%, -50%) scale(1.06);
+        opacity: 1
+      }
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 10;
+      text-align: center;
+      padding: 2rem 1.5rem;
+      animation: heroReveal 2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+      opacity: 0;
+    }
+
+    @keyframes heroReveal {
+      0% {
+        opacity: 0;
+        transform: translateY(25px)
+      }
+
+      100% {
+        opacity: 1;
+        transform: translateY(0)
+      }
+    }
+
+    .hero-om {
+      font-size: 2.6rem;
+      color: var(--gold-lt);
+      margin-bottom: 0.6rem;
+      display: block;
+      animation: omGlow 3s ease-in-out infinite;
+      text-shadow: 0 0 20px rgba(232, 192, 104, 0.6);
+    }
+
+    @keyframes omGlow {
+
+      0%,
+      100% {
+        text-shadow: 0 0 15px rgba(232, 192, 104, 0.5)
+      }
+
+      50% {
+        text-shadow: 0 0 35px rgba(232, 192, 104, 0.9), 0 0 60px rgba(232, 99, 26, 0.3)
+      }
+    }
+
+    .hero-tagline {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(0.55rem, 1.3vw, 0.72rem);
+      letter-spacing: 0.45em;
+      color: var(--gold-lt);
+      text-transform: uppercase;
+      margin-bottom: 1rem;
+      opacity: 0.85;
+    }
+
+    /* Behind names: Jain Prateek Chihna by default; Śrī Gaṇeśa when ?type=uj (data-name-order="uj") */
+    .hero-ganesh-frame {
+      position: relative;
+      display: inline-block;
+      padding: 0.5rem 2rem 1rem;
+    }
+
+    .hero-deity-art {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -52%);
+      width: min(280px, 85vw);
+      height: auto;
+      max-height: min(360px, 50vh);
+      pointer-events: none;
+      z-index: -1;
+      opacity: 0.52;
+      display: block;
+      overflow: visible;
+      object-fit: contain;
+    }
+
+    .hero-ganesh-art {
+      display: none;
+      width: min(380px, 92vw);
+      max-height: min(500px, 60vh);
+    }
+
+    .hero-jain-art {
+      display: block;
+      width: min(320px, 88vw);
+      max-height: min(520px, 62vh);
+      transform: translate(-50%, -52%) translateY(8px);
+    }
+
+    html[data-name-order="uj"] .hero-ganesh-frame .hero-ganesh-art {
+      display: block;
+    }
+
+    html[data-name-order="uj"] .hero-ganesh-frame .hero-jain-art {
+      display: none;
+    }
+
+    .hero-names {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      font-family: 'Great Vibes', cursive;
+      font-size: clamp(3.2rem, 9.5vw, 6.5rem);
+      line-height: 1.05;
+      color: #FFF8E8;
+      letter-spacing: 0.02em;
+      text-shadow: 0 0 30px rgba(232, 192, 104, 0.35), 0 2px 0 rgba(155, 28, 46, 0.4);
+    }
+
+    .hero-names .hero-name-first {
+      order: 1;
+    }
+
+    .hero-names .hero-amp {
+      order: 2;
+    }
+
+    .hero-names .hero-name-second {
+      order: 3;
+    }
+
+    html[data-name-order="uj"] .hero-names .hero-name-first {
+      order: 3;
+    }
+
+    html[data-name-order="uj"] .hero-names .hero-name-second {
+      order: 1;
+    }
+
+    .hero-amp {
+      display: block;
+      font-family: 'Cinzel', serif;
+      font-size: clamp(1rem, 3vw, 2rem);
+      color: var(--gold-lt);
+      letter-spacing: 0.3em;
+      margin: 0.2rem 0;
+      text-transform: uppercase;
+    }
+
+    .marigold-div {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.6rem;
+      margin: 1rem 0;
+    }
+
+    .marigold-line {
+      height: 1px;
+      width: 70px;
+      background: linear-gradient(to right, transparent, var(--gold));
+    }
+
+    .marigold-line.r {
+      background: linear-gradient(to left, transparent, var(--gold));
+    }
+
+    .hero-date {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(0.7rem, 1.8vw, 0.95rem);
+      letter-spacing: 0.25em;
+      color: var(--blush);
+      margin-bottom: 0.4rem;
+    }
+
+    .hero-subtitle {
+      font-family: 'Libre Baskerville', serif;
+      font-style: italic;
+      font-size: clamp(0.95rem, 2.2vw, 1.25rem);
+      color: rgba(253, 245, 232, 0.75);
+      line-height: 1.75;
+      max-width: 420px;
+      margin: 0 auto 0.6rem;
+    }
+
+    .hero-hashtag {
+      font-family: 'Cinzel', serif;
+      font-size: 0.72rem;
+      letter-spacing: 0.2em;
+      color: var(--gold-lt);
+      opacity: 0.8;
+      margin-bottom: 2rem;
+      display: block;
+    }
+
+    .cta-btn {
+      display: inline-block;
+      padding: 0.85rem 2.6rem;
+      font-family: 'Cinzel', serif;
+      font-size: 0.7rem;
+      letter-spacing: 0.35em;
+      text-transform: uppercase;
+      color: var(--text-dark);
+      text-decoration: none;
+      background: linear-gradient(135deg, var(--turmeric), var(--gold-lt), var(--saffron));
+      cursor: pointer;
+      position: relative;
+      overflow: hidden;
+      clip-path: polygon(10px 0%, calc(100% - 10px) 0%, 100% 50%, calc(100% - 10px) 100%, 10px 100%, 0% 50%);
+      transition: all 0.4s ease;
+      box-shadow: 0 4px 20px rgba(232, 99, 26, 0.35);
+    }
+
+    .cta-btn:hover {
+      transform: translateY(-2px) scale(1.02);
+      box-shadow: 0 8px 32px rgba(232, 99, 26, 0.55);
+    }
+
+    /* COUNTDOWN */
+    .hero-countdown {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      margin: 1.2rem auto 1rem;
+      padding: 0.9rem 1.6rem;
+      background: rgba(26, 5, 8, 0.28);
+      border: 1px solid rgba(201, 146, 42, 0.28);
+      border-top: 1px solid rgba(232, 192, 104, 0.36);
+      border-bottom: 1px solid rgba(232, 192, 104, 0.36);
+      backdrop-filter: blur(10px);
+      position: relative;
+      max-width: 420px;
+    }
+
+    .hero-countdown::before,
+    .hero-countdown::after {
+      content: '❁';
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      color: rgba(232, 192, 104, 0.5);
+      font-size: 0.7rem;
+    }
+
+    .hero-countdown::before {
+      left: 0.55rem;
+    }
+
+    .hero-countdown::after {
+      right: 0.55rem;
+    }
+
+    .countdown-unit {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-width: 3.4rem;
+    }
+
+    .countdown-num {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(1.6rem, 5vw, 2.4rem);
+      font-weight: 600;
+      color: #FFF8E8;
+      line-height: 1;
+      letter-spacing: 0.04em;
+      text-shadow: 0 0 18px rgba(232, 192, 104, 0.5), 0 2px 0 rgba(155, 28, 46, 0.4);
+      transition: transform 0.18s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .countdown-num.tick {
+      transform: scale(1.18);
+    }
+
+    .countdown-label {
+      font-family: 'Cinzel', serif;
+      font-size: 0.5rem;
+      letter-spacing: 0.4em;
+      text-transform: uppercase;
+      color: var(--gold-lt);
+      opacity: 0.75;
+      margin-top: 0.3rem;
+    }
+
+    .countdown-sep {
+      font-size: 0.55rem;
+      color: var(--saffron);
+      opacity: 0.65;
+      align-self: flex-start;
+      margin-top: 0.5rem;
+    }
+
+    /* SECTIONS */
+    section {
+      padding: 5rem 1.5rem;
+      position: relative;
+    }
+
+    .section-inner {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+
+    .section-heading {
+      text-align: center;
+      margin-bottom: 2.5rem;
+      position: relative;
+    }
+
+    .section-tag {
+      display: block;
+      font-family: 'Cinzel', serif;
+      font-size: 0.6rem;
+      letter-spacing: 0.5em;
+      text-transform: uppercase;
+      color: var(--saffron);
+      margin-bottom: 0.6rem;
+    }
+
+    .section-title {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(1.7rem, 4vw, 2.6rem);
+      color: var(--crimson);
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      line-height: 1.2;
+    }
+
+    .rangoli-div {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      margin: 1rem auto 0;
+      width: fit-content;
+    }
+
+    .r-dot {
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--gold);
+    }
+
+    .r-line {
+      height: 1px;
+      width: 40px;
+      background: linear-gradient(to right, var(--gold), var(--saffron));
+    }
+
+    .r-diam {
+      width: 8px;
+      height: 8px;
+      background: var(--saffron);
+      transform: rotate(45deg);
+    }
+
+    .fade-in {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.85s cubic-bezier(0.16, 1, 0.3, 1), transform 0.85s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* INVITE */
+    #invite {
+      background: linear-gradient(160deg, #FDF5E8 0%, #FAF0D0 50%, #FDF5E8 100%);
+    }
+
+    .invite-card {
+      position: relative;
+      background: rgba(253, 245, 232, 0.72);
+      border: 1px solid rgba(201, 146, 42, 0.3);
+      padding: clamp(3rem, 6vw, 5rem) clamp(2rem, 5vw, 4.5rem);
+      text-align: center;
+      box-shadow: 0 4px 40px rgba(155, 28, 46, 0.07), inset 0 0 60px rgba(201, 146, 42, 0.04);
+    }
+
+    .invite-card::before {
+      content: '';
+      position: absolute;
+      inset: 10px;
+      border: 1px solid rgba(201, 146, 42, 0.18);
+      pointer-events: none;
+    }
+
+    .invite-body {
+      font-family: 'Libre Baskerville', serif;
+      font-size: clamp(1rem, 2.3vw, 1.22rem);
+      line-height: 2;
+      color: var(--text-mid);
+      font-style: italic;
+    }
+
+    .invite-highlight {
+      font-style: normal;
+      font-weight: 700;
+      color: var(--crimson);
+    }
+
+    .invite-shubh {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(1.3rem, 3vw, 1.9rem);
+      color: var(--gold);
+      letter-spacing: 0.15em;
+      display: block;
+      margin-bottom: 1.2rem;
+    }
+
+    /* EVENTS */
+    #events {
+      background: radial-gradient(ellipse at 50% 50%, #3D0F18 0%, #2B0810 60%, #1A0508 100%);
+    }
+
+    #events::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image: repeating-linear-gradient(45deg, rgba(201, 146, 42, 0.04) 0, rgba(201, 146, 42, 0.04) 1px, transparent 0, transparent 50%);
+      background-size: 20px 20px;
+      pointer-events: none;
+    }
+
+    /* Events: two columns × three rows (1–2, 3–4, 5–6); all scratch tiles same square size */
+    .events-puzzle-grid-wrap {
+      margin-top: 2.35rem;
+      overflow: visible;
+      padding: 6px 2px 10px;
+    }
+
+    .events-cards-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: clamp(10px, 2.2vw, 16px);
+      width: 100%;
+      max-width: min(640px, 100%);
+      margin: 0 auto;
+    }
+
+    .events-cards-grid .puzzle-piece {
+      position: relative;
+      margin: 0;
+      min-width: 0;
+      min-height: 0;
+      aspect-ratio: 1;
+      height: auto;
+      display: flex;
+      flex-direction: column;
+      clip-path: none;
+      filter: drop-shadow(0 4px 16px rgba(0, 0, 0, 0.28));
+      border-radius: 6px;
+      overflow: hidden;
+      overscroll-behavior: none;
+    }
+
+    .puzzle-piece {
+      position: relative;
+      margin: 0;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .scratch-wrapper {
+      position: relative;
+      overflow: visible;
+      cursor: crosshair;
+      user-select: none;
+      -webkit-user-select: none;
+      flex: 1;
+      min-height: 0;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .scratch-reveal {
+      background: linear-gradient(165deg, var(--cream), var(--parchment));
+      border: 1px solid rgba(201, 146, 42, 0.42);
+      padding: clamp(0.75rem, 2.5vw, 1.35rem) clamp(0.45rem, 1.8vw, 0.95rem) clamp(0.65rem, 2vw, 1.15rem);
+      text-align: center;
+      flex: 1;
+      min-height: 0;
+      height: 100%;
+      width: 100%;
+      box-sizing: border-box;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .events-cards-grid .scratch-reveal {
+      overflow: hidden;
+      justify-content: flex-start;
+      padding: clamp(0.58rem, 1.9vw, 1rem) clamp(0.52rem, 2.2vw, 1.05rem) clamp(0.58rem, 1.9vw, 1.05rem);
+    }
+
+    /* Let 3D flip show; tile outer clip still comes from .puzzle-piece */
+    .events-cards-grid .scratch-wrapper.revealed .scratch-reveal,
+    .events-cards-grid .scratch-wrapper:has(.scratch-canvas.done) .scratch-reveal {
+      overflow: visible;
+    }
+
+    /* Flip inner faces scroll if copy is long; outer reveal stays clipped */
+    .events-cards-grid .scratch-wrapper.revealed .event-flip-face,
+    .events-cards-grid .scratch-wrapper:has(.scratch-canvas.done) .event-flip-face {
+      overflow-x: hidden;
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+      overscroll-behavior: contain;
+    }
+
+    .event-flip-root {
+      flex: 1;
+      min-height: 0;
+      width: 100%;
+      perspective: 900px;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .event-flip-track {
+      flex: 1;
+      min-height: 0;
+      width: 100%;
+      position: relative;
+      transform-style: preserve-3d;
+      transition: transform 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+      outline: none;
+    }
+
+    .event-flip-root.is-flipped .event-flip-track {
+      transform: rotateY(180deg);
+    }
+
+    .event-flip-face {
+      position: absolute;
+      inset: 0;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      padding: 0.1rem 0 0;
+      box-sizing: border-box;
+      overflow: hidden;
+    }
+
+    .event-flip-back {
+      transform: rotateY(180deg);
+    }
+
+    .scratch-wrapper.revealed .event-flip-track,
+    .scratch-wrapper:has(.scratch-canvas.done) .event-flip-track {
+      cursor: pointer;
+    }
+
+    .scratch-wrapper.revealed,
+    .scratch-wrapper:has(.scratch-canvas.done) {
+      cursor: default;
+    }
+
+    .event-flip-track:focus-visible {
+      outline: 2px solid var(--gold-lt);
+      outline-offset: 3px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .event-flip-track {
+        transition: none;
+      }
+    }
+
+    .scratch-watermark {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      background-image: var(--event-watermark-image);
+      background-size: cover;
+      background-position: center;
+      opacity: var(--event-watermark-opacity, 0.13);
+      mix-blend-mode: multiply;
+      filter: grayscale(0.35) contrast(1.06);
+    }
+
+    .scratch-reveal>*:not(.scratch-watermark) {
+      position: relative;
+      z-index: 1;
+    }
+
+    .scratch-reveal::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 0;
+      height: 0;
+      border-style: solid;
+      border-width: 0 20px 20px 0;
+      border-color: transparent rgba(201, 146, 42, 0.35) transparent transparent;
+      z-index: 2;
+      pointer-events: none;
+    }
+
+    .scratch-canvas {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      touch-action: none;
+      z-index: 4;
+      pointer-events: auto;
+      background: transparent;
+    }
+
+    .scratch-canvas.done {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: none;
+    }
+
+    .event-icon {
+      width: 2.65rem;
+      height: 2.65rem;
+      margin-bottom: 0.45rem;
+      flex-shrink: 0;
+      position: relative;
+      border-radius: 999px;
+      background: radial-gradient(circle at 30% 25%, rgba(232, 192, 104, 0.35), rgba(201, 146, 42, 0.12) 45%, rgba(155, 28, 46, 0.08) 72%, rgba(26, 5, 8, 0.08));
+      box-shadow: inset 0 0 0 1px rgba(201, 146, 42, 0.35), 0 6px 14px rgba(0, 0, 0, 0.16);
+      overflow: hidden;
+    }
+
+    .event-icon::before,
+    .event-icon::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+    }
+
+    /* Engagement & Sangeet — GIF in circular frame; transparent chip + blend so GIF background melts into card */
+    .event-icon.event-icon-sangeet {
+      background: transparent;
+      box-shadow: inset 0 0 0 1px rgba(201, 146, 42, 0.42), 0 4px 14px rgba(0, 0, 0, 0.12);
+    }
+
+    .event-icon-sangeet::before,
+    .event-icon-sangeet::after {
+      display: none;
+      content: none;
+    }
+
+    .event-icon-sangeet img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      border-radius: 999px;
+      mix-blend-mode: multiply;
+      opacity: 0.96;
+    }
+
+    /* Haldi — GIF in circular frame (same treatment as Sangeet) */
+    .event-icon.event-icon-haldi {
+      background: transparent;
+      box-shadow: inset 0 0 0 1px rgba(201, 146, 42, 0.42), 0 4px 14px rgba(0, 0, 0, 0.12);
+    }
+
+    .event-icon-haldi::before,
+    .event-icon-haldi::after {
+      display: none;
+      content: none;
+    }
+
+    .event-icon-haldi img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      border-radius: 999px;
+      mix-blend-mode: multiply;
+      opacity: 0.96;
+    }
+
+    /* Pool Party — GIF in circular frame */
+    .event-icon.event-icon-pool {
+      background: transparent;
+      box-shadow: inset 0 0 0 1px rgba(201, 146, 42, 0.42), 0 4px 14px rgba(0, 0, 0, 0.12);
+    }
+
+    .event-icon-pool::before,
+    .event-icon-pool::after {
+      display: none;
+      content: none;
+    }
+
+    .event-icon-pool img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      border-radius: 999px;
+      mix-blend-mode: multiply;
+      opacity: 0.96;
+    }
+
+    /* UJ Merry Mela — GIF in circular frame */
+    .event-icon.event-icon-mela {
+      background: transparent;
+      box-shadow: inset 0 0 0 1px rgba(201, 146, 42, 0.42), 0 4px 14px rgba(0, 0, 0, 0.12);
+    }
+
+    .event-icon-mela::before,
+    .event-icon-mela::after {
+      display: none;
+      content: none;
+    }
+
+    .event-icon-mela img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      border-radius: 999px;
+      mix-blend-mode: multiply;
+      opacity: 0.96;
+    }
+
+    /* Barat — GIF in circular frame */
+    .event-icon.event-icon-barat {
+      background: transparent;
+      box-shadow: inset 0 0 0 1px rgba(201, 146, 42, 0.42), 0 4px 14px rgba(0, 0, 0, 0.12);
+    }
+
+    .event-icon-barat::before,
+    .event-icon-barat::after {
+      display: none;
+      content: none;
+    }
+
+    .event-icon-barat img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      border-radius: 999px;
+      mix-blend-mode: multiply;
+      opacity: 0.96;
+    }
+
+    /* Wedding (reception day) — GIF in circular frame */
+    .event-icon.event-icon-reception {
+      background: transparent;
+      box-shadow: inset 0 0 0 1px rgba(201, 146, 42, 0.42), 0 4px 14px rgba(0, 0, 0, 0.12);
+    }
+
+    .event-icon-reception::before,
+    .event-icon-reception::after {
+      display: none;
+      content: none;
+    }
+
+    .event-icon-reception img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      border-radius: 999px;
+      mix-blend-mode: multiply;
+      opacity: 0.96;
+    }
+
+    /* Pitti / Mayra — GIF in circular frame */
+    .event-icon.event-icon-pitti {
+      background: transparent;
+      box-shadow: inset 0 0 0 1px rgba(201, 146, 42, 0.42), 0 4px 14px rgba(0, 0, 0, 0.12);
+    }
+
+    .event-icon-pitti::before,
+    .event-icon-pitti::after {
+      display: none;
+      content: none;
+    }
+
+    .event-icon-pitti img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      border-radius: 999px;
+      mix-blend-mode: multiply;
+      opacity: 0.96;
+    }
+
+    .event-name {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(0.86rem, 2.85vw, 1.12rem);
+      font-weight: 600;
+      color: var(--crimson);
+      letter-spacing: 0.05em;
+      margin-bottom: 0.38rem;
+      line-height: 1.28;
+      max-width: 100%;
+      overflow-wrap: anywhere;
+      hyphens: auto;
+    }
+
+    .event-date {
+      font-family: 'Libre Baskerville', serif;
+      font-size: clamp(0.76rem, 2.35vw, 0.92rem);
+      font-style: italic;
+      color: var(--gold);
+      margin-bottom: 0.24rem;
+      line-height: 1.42;
+      white-space: pre-line;
+    }
+
+    .event-dress-block {
+      margin-top: 0.48rem;
+      padding-top: 0.42rem;
+      border-top: 1px solid rgba(201, 146, 42, 0.28);
+      width: 100%;
+      max-width: 18.5rem;
+    }
+
+    .event-dress-label {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(0.58rem, 1.65vw, 0.74rem);
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 0.22rem;
+      opacity: 0.92;
+    }
+
+    .event-dress {
+      font-family: 'Libre Baskerville', serif;
+      font-size: clamp(0.68rem, 2vw, 0.84rem);
+      font-style: italic;
+      line-height: 1.45;
+      color: var(--text-mid);
+      margin: 0;
+      white-space: pre-line;
+    }
+
+    .event-accent {
+      display: flex;
+      justify-content: center;
+      gap: 3px;
+      margin-top: 0.7rem;
+    }
+
+    .event-accent span {
+      width: 4px;
+      height: 4px;
+      background: var(--saffron);
+      transform: rotate(45deg);
+      opacity: 0.6;
+    }
+
+    .confetti-piece {
+      position: absolute;
+      width: 8px;
+      height: 8px;
+      pointer-events: none;
+      border-radius: 1px;
+      animation: confettiFall 1.25s ease-out forwards;
+      z-index: 20;
+    }
+
+    @keyframes confettiFall {
+      0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1
+      }
+
+      100% {
+        transform: translateY(100px) rotate(900deg);
+        opacity: 0
+      }
+    }
+
+    .scratch-wrapper.revealed {
+      box-shadow: 0 0 0 2px rgba(201, 146, 42, 0.4), 0 8px 30px rgba(155, 28, 46, 0.15);
+      cursor: default;
+    }
+
+    /* VENUE */
+    #venue {
+      background: linear-gradient(160deg, #FDF5E8 0%, #FAF0D0 50%, #FDF5E8 100%);
+    }
+
+    .venue-rajput-frame {
+      max-width: 640px;
+      margin: 2.5rem auto 0;
+      position: relative;
+    }
+
+    .venue-card {
+      border: 1px solid rgba(201, 146, 42, 0.3);
+      padding: 3.5rem 2.5rem 2.5rem;
+      text-align: center;
+      position: relative;
+      background: rgba(253, 245, 232, 0.65);
+      box-shadow: 0 4px 35px rgba(155, 28, 46, 0.07);
+      overflow: hidden;
+      transition: transform 0.5s ease;
+    }
+
+    .venue-card:hover {
+      transform: scale(1.012);
+    }
+
+    .venue-card::before {
+      content: '';
+      position: absolute;
+      inset: 10px;
+      border: 1px dashed rgba(201, 146, 42, 0.15);
+      pointer-events: none;
+    }
+
+    .venue-name {
+      font-family: 'Cinzel', serif;
+      font-size: clamp(2rem, 5.5vw, 3.2rem);
+      font-weight: 600;
+      color: var(--crimson);
+      letter-spacing: 0.08em;
+      margin-bottom: 0.4rem;
+    }
+
+    .venue-sub {
+      font-family: 'Cinzel', serif;
+      font-size: 0.65rem;
+      letter-spacing: 0.4em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 1.5rem;
+    }
+
+    .venue-description {
+      font-family: 'Libre Baskerville', serif;
+      font-style: italic;
+      font-size: clamp(0.95rem, 2vw, 1.1rem);
+      color: var(--text-mid);
+      line-height: 1.85;
+      max-width: 440px;
+      margin: 0 auto 1.8rem;
+    }
+
+    .venue-facts {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: clamp(0.75rem, 4vw, 2rem);
+      width: 100%;
+      max-width: min(22rem, 100%);
+      margin: 0 auto;
+      justify-items: center;
+      align-items: start;
+    }
+
+    .venue-fact {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      text-align: center;
+      width: 100%;
+      min-width: 0;
+    }
+
+    .venue-fact-val {
+      display: block;
+      font-family: 'Cinzel', serif;
+      font-size: 2rem;
+      font-weight: 600;
+      color: var(--crimson);
+      line-height: 1;
+      text-align: center;
+      width: 100%;
+    }
+
+    .venue-fact-label {
+      display: block;
+      font-family: 'Cinzel', serif;
+      font-size: 0.55rem;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: var(--text-lt);
+      margin-top: 0.35rem;
+      text-align: center;
+      width: 100%;
+      line-height: 1.35;
+    }
+
+    body.hindi-mode .venue-fact-val {
+      font-family: 'Cinzel', serif;
+    }
+
+    body.hindi-mode .venue-fact-label {
+      letter-spacing: 0.04em;
+      font-size: clamp(0.62rem, 1.85vw, 0.78rem);
+    }
+
+    .venue-address {
+      font-family: 'Cinzel', serif;
+      font-size: 0.72rem;
+      letter-spacing: 0.12em;
+      color: var(--text-lt);
+      margin-bottom: 0.6rem;
+    }
+
+    .venue-address-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45em;
+      color: var(--gold);
+      text-decoration: none;
+      letter-spacing: inherit;
+      transition: color 0.2s ease;
+    }
+
+    .venue-address-text {
+      text-decoration: none;
+    }
+
+    .venue-map-icon {
+      width: 1.15em;
+      height: 1.15em;
+      flex-shrink: 0;
+      color: currentColor;
+      vertical-align: middle;
+    }
+
+    .venue-address-link:hover {
+      color: var(--saffron);
+    }
+
+    .venue-address-link:focus-visible {
+      outline: 2px solid var(--gold-lt);
+      outline-offset: 3px;
+      border-radius: 2px;
+    }
+
+    /* Full-bleed forest photo: warm grade + cream vignette to match venue card */
+    .venue-forest-wrap {
+      position: relative;
+      width: calc(100% + 5rem);
+      margin: 0 -2.5rem 1.2rem;
+      max-width: none;
+      height: clamp(88px, 22vw, 140px);
+      overflow: hidden;
+      background: var(--cream);
+    }
+
+    .venue-forest-wrap::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: 1;
+      background:
+        linear-gradient(90deg,
+          rgba(253, 245, 232, 0.92) 0%,
+          rgba(253, 245, 232, 0) 14%,
+          rgba(253, 245, 232, 0) 86%,
+          rgba(253, 245, 232, 0.92) 100%),
+        linear-gradient(180deg,
+          rgba(253, 245, 232, 0.75) 0%,
+          rgba(253, 245, 232, 0.06) 28%,
+          rgba(250, 240, 208, 0.1) 72%,
+          rgba(253, 245, 232, 0.65) 100%);
+    }
+
+    .venue-forest-img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 42%;
+      filter: sepia(22%) saturate(0.88) brightness(1.04) contrast(0.96);
+      transform: scale(1.03);
+      transform-origin: center center;
+    }
+
+    .cd-section-label {
+      display: block;
+      font-family: 'Cinzel', serif;
+      font-size: 0.6rem;
+      letter-spacing: 0.5em;
+      text-transform: uppercase;
+      color: var(--blush);
+      margin-bottom: 0.5rem;
+    }
+
+    #countdown-section .cd-headline--since {
+      display: none;
+    }
+
+    #countdown-section.mode-since .cd-headline--countdown {
+      display: none;
+    }
+
+    #countdown-section.mode-since .cd-headline--since {
+      display: block;
+    }
+
+    .cd-wedding-date {
+      font-family: 'Great Vibes', cursive;
+      font-size: clamp(1.6rem, 4vw, 2.4rem);
+      color: var(--gold-lt);
+      margin-bottom: 0.85rem;
+      line-height: 1.2;
+      text-shadow: 0 0 28px rgba(232, 192, 104, 0.22);
+    }
+
+    /* Countdown section — grid + headline + timer (carousel lives in #closing) */
+    #countdown-section {
+      background: radial-gradient(ellipse at 50% 50%, #3D0F18 0%, #2B0810 60%, #1A0508 100%);
+      position: relative;
+      overflow: hidden;
+      padding: 0.35rem 1.5rem 1.35rem;
+      isolation: isolate;
+    }
+
+    #countdown-section::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      pointer-events: none;
+      background: linear-gradient(
+        180deg,
+        rgba(26, 5, 8, 0.35) 0%,
+        rgba(43, 8, 16, 0.72) 42%,
+        rgba(26, 5, 8, 0.88) 100%
+      );
+    }
+
+    .cd-countdown-grid {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      opacity: 0.07;
+      z-index: 1;
+    }
+
+    .cd-countdown-fore {
+      position: relative;
+      z-index: 3;
+      max-width: 600px;
+      margin: 0 auto;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      padding: 0;
+    }
+
+    .cd-countdown-fore .cd-section-label {
+      text-shadow: 0 1px 12px rgba(26, 5, 8, 0.85), 0 0 20px rgba(26, 5, 8, 0.5);
+    }
+
+    .cd-countdown-fore .cd-wedding-date {
+      text-shadow:
+        0 0 28px rgba(232, 192, 104, 0.28),
+        0 2px 14px rgba(26, 5, 8, 0.92),
+        0 0 22px rgba(26, 5, 8, 0.55);
+    }
+
+    .cd-countdown-fore .hero-countdown {
+      filter: drop-shadow(0 2px 14px rgba(26, 5, 8, 0.75));
+    }
+
+    .cd-carousel {
+      margin: 0 auto 1.75rem;
+      max-width: 520px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .cd-carousel.cd-carousel--bg {
+      position: absolute;
+      inset: 0;
+      margin: 0;
+      max-width: none;
+      width: 100%;
+      z-index: 0;
+      display: flex;
+      flex-direction: column;
+      pointer-events: none;
+    }
+
+    .cd-carousel--bg .cd-carousel-viewport {
+      pointer-events: auto;
+    }
+
+    .cd-carousel-viewport {
+      position: relative;
+      width: 100%;
+      display: flex;
+      flex-direction: row;
+      flex-wrap: nowrap;
+      align-items: stretch;
+      flex: 1 1 auto;
+      min-height: 0;
+      border-radius: 12px;
+      overflow-x: auto;
+      overflow-y: hidden;
+      scroll-snap-type: x mandatory;
+      scroll-behavior: smooth;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+      border: 1px solid rgba(201, 146, 42, 0.48);
+      box-shadow:
+        0 10px 36px rgba(0, 0, 0, 0.38),
+        inset 0 0 0 1px rgba(232, 192, 104, 0.1);
+      background: rgba(26, 5, 8, 0.55);
+    }
+
+    /* Disable snap during JS scroll/rewind so snap doesn't animate through slides 3→2→1 */
+    .cd-carousel-viewport.cd-carousel-viewport--programmatic {
+      scroll-snap-type: none;
+    }
+
+    .cd-carousel--bg .cd-carousel-viewport {
+      flex: 1 1 auto;
+      border-radius: 0;
+      border: none;
+      box-shadow: none;
+      background: transparent;
+    }
+
+    /* Closing carousel: transform track (true infinite loop; no scroll-snap / scrollend) */
+    #closing .cd-carousel-viewport.cd-carousel-viewport--transform {
+      display: block;
+      overflow: hidden;
+      scroll-snap-type: none;
+      scroll-behavior: auto;
+    }
+
+    #closing .cd-carousel-viewport--transform .cd-carousel-track {
+      display: flex;
+      flex-direction: row;
+      height: 100%;
+      width: calc(var(--cd-total, 1) * 100%);
+      will-change: transform;
+    }
+
+    #closing .cd-carousel-viewport--transform .cd-carousel-slide {
+      flex: 0 0 calc(100% / var(--cd-total, 1));
+      min-width: 0;
+      scroll-snap-align: unset;
+      scroll-snap-stop: unset;
+    }
+
+    .cd-carousel-viewport::-webkit-scrollbar {
+      display: none;
+    }
+
+    .cd-carousel-slide {
+      flex: 0 0 100%;
+      min-width: 0;
+      scroll-snap-align: start;
+      scroll-snap-stop: always;
+      box-sizing: border-box;
+      aspect-ratio: 16 / 10;
+      min-height: 160px;
+      overflow: hidden;
+    }
+
+    .cd-carousel--bg .cd-carousel-slide {
+      aspect-ratio: auto;
+      align-self: stretch;
+      min-height: 100%;
+      height: auto;
+    }
+
+    .cd-carousel--bg .cd-carousel-slide img {
+      min-height: 100%;
+      height: 100%;
+    }
+
+    .cd-carousel-slide img {
+      width: 100%;
+      height: 100%;
+      max-width: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .cd-carousel-viewport {
+        scroll-behavior: auto;
+      }
+    }
+
+    .events-scratch-hint {
+      text-align: center;
+      font-family: 'Libre Baskerville', serif;
+      font-style: italic;
+      font-size: 0.88rem;
+      color: rgba(242, 196, 206, 0.7);
+      margin-top: 1rem;
+    }
+
+    /* CLOSING — full-bleed carousel (same #countdown-carousel IDs as init script) + overlay */
+    #closing {
+      background: radial-gradient(ellipse at 50% 50%, #3D0F18 0%, #2B0810 60%, #1A0508 100%);
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      padding: 3.75rem 1.5rem 1.25rem;
+      isolation: isolate;
+      min-height: clamp(420px, 72vh, 720px);
+    }
+
+    #closing::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      pointer-events: none;
+      background: linear-gradient(
+        180deg,
+        rgba(26, 5, 8, 0.38) 0%,
+        rgba(43, 8, 16, 0.68) 45%,
+        rgba(26, 5, 8, 0.82) 100%
+      );
+    }
+
+    #closing .closing-mandala {
+      z-index: 1;
+    }
+
+    /* Carousel fades into section BG at edges (no hard crop) */
+    #closing .cd-carousel.cd-carousel--bg {
+      -webkit-mask-image:
+        linear-gradient(to bottom, transparent 0%, #000 14%, #000 86%, transparent 100%),
+        linear-gradient(to right, transparent 0%, #000 10%, #000 90%, transparent 100%);
+      mask-image:
+        linear-gradient(to bottom, transparent 0%, #000 14%, #000 86%, transparent 100%),
+        linear-gradient(to right, transparent 0%, #000 10%, #000 90%, transparent 100%);
+      -webkit-mask-composite: source-in;
+      mask-composite: intersect;
+      -webkit-mask-size: 100% 100%;
+      mask-size: 100% 100%;
+      -webkit-mask-repeat: no-repeat;
+      mask-repeat: no-repeat;
+    }
+
+    #closing .closing-wave-divider {
+      width: 100%;
+      max-width: 500px;
+      margin: 1.35rem auto 0;
+      display: block;
+      opacity: 0.5;
+    }
+
+    .closing-quote {
+      font-family: 'Libre Baskerville', serif;
+      font-style: italic;
+      font-size: clamp(1.3rem, 3.5vw, 2rem);
+      color: var(--parchment);
+      line-height: 1.65;
+      max-width: 580px;
+      margin: 0 auto 1.5rem;
+    }
+
+    .closing-sub {
+      font-family: 'Cinzel', serif;
+      font-size: 0.65rem;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: var(--gold-lt);
+      opacity: 0.75;
+      margin-bottom: 2rem;
+    }
+
+    .closing-names {
+      font-family: 'Great Vibes', cursive;
+      font-size: clamp(2.5rem, 7vw, 4rem);
+      color: var(--gold-lt);
+      margin-bottom: 2.5rem;
+      text-shadow: 0 0 25px rgba(232, 192, 104, 0.3);
+    }
+
+    footer {
+      background: #1A0508;
+      padding: 1.8rem;
+      text-align: center;
+      border-top: 1px solid rgba(201, 146, 42, 0.2);
+    }
+
+    footer p {
+      font-family: 'Cinzel', serif;
+      font-size: 0.62rem;
+      letter-spacing: 0.28em;
+      color: rgba(232, 192, 104, 0.6);
+    }
+
+    .footer-instagram-wrap {
+      margin-top: 1.15rem;
+    }
+
+    .footer-instagram {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      font-family: 'Cinzel', serif;
+      font-size: 0.58rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: rgba(232, 192, 104, 0.78);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(201, 146, 42, 0.4);
+      padding-bottom: 3px;
+      transition: color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .footer-instagram-logo {
+      flex-shrink: 0;
+      width: 1.05rem;
+      height: 1.05rem;
+      opacity: 0.92;
+    }
+
+    .footer-instagram:hover {
+      color: var(--gold-lt);
+      border-bottom-color: rgba(232, 192, 104, 0.55);
+    }
+
+    body.hindi-mode .footer-instagram {
+      letter-spacing: normal;
+      text-transform: none;
+      font-family: var(--font-hindi-text);
+    }
+
+    /* TEMPLE BORDER ROW */
+    .temple-border {
+      width: 100%;
+      overflow: hidden;
+      line-height: 0;
+      pointer-events: none;
+      display: block;
+    }
+
+    /* FIREWORKS — launched when wedding countdown hits zero */
+    .fireworks-overlay {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 10050;
+      overflow: hidden;
+    }
+
+    .fw-rocket {
+      position: absolute;
+      bottom: -8px;
+      left: var(--fw-left, 50%);
+      width: 3px;
+      height: 18px;
+      margin-left: -1.5px;
+      border-radius: 2px;
+      transform: translateX(-50%);
+      box-shadow: 0 0 12px currentColor, 0 0 22px currentColor;
+      animation: fwRocket var(--fw-dur, 0.85s) cubic-bezier(0.15, 0.75, 0.08, 1) forwards;
+    }
+
+    @keyframes fwRocket {
+      0% {
+        bottom: -8px;
+        opacity: 1;
+      }
+
+      90% {
+        opacity: 1;
+      }
+
+      100% {
+        bottom: var(--fw-apex, 58vh);
+        opacity: 0;
+      }
+    }
+
+    .fw-spark {
+      position: absolute;
+      width: var(--fw-sw, 5px);
+      height: var(--fw-sw, 5px);
+      margin-left: calc(var(--fw-sw, 5px) * -0.5);
+      margin-top: calc(var(--fw-sw, 5px) * -0.5);
+      border-radius: 50%;
+      box-shadow: 0 0 8px currentColor, 0 0 14px currentColor;
+      animation: fwSpark var(--fw-sp-dur, 1s) ease-out forwards;
+    }
+
+    @keyframes fwSpark {
+      0% {
+        transform: translate(0, 0) scale(1);
+        opacity: 1;
+      }
+
+      100% {
+        transform: translate(var(--fw-dx), var(--fw-dy)) scale(0.12);
+        opacity: 0;
+      }
+    }
+
+    @media(max-width:600px) {
+      section {
+        padding: 3.5rem 1.1rem;
+      }
+
+      .invite-card {
+        padding: 2rem 1.3rem;
+      }
+
+      .venue-card {
+        padding: 2.5rem 1.5rem 2rem;
+      }
+
+      .venue-forest-wrap {
+        width: calc(100% + 3rem);
+        margin-left: -1.5rem;
+        margin-right: -1.5rem;
+      }
+
+      .event-icon {
+        width: 2.2rem;
+        height: 2.2rem;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      .petal {
+        animation: none !important;
+        opacity: 0 !important;
+        visibility: hidden;
+      }
+
+      .hero-glow {
+        animation: none;
+        transform: translate(-50%, -50%);
+        opacity: 0.8;
+      }
+
+      .hero-content {
+        animation: none;
+        opacity: 1;
+        transform: none;
+      }
+
+      .hero-om {
+        animation: none;
+        text-shadow: 0 0 12px rgba(232, 192, 104, 0.45);
+      }
+
+      .fade-in {
+        transition: none;
+        transform: none;
+      }
+
+      .fade-in.visible {
+        transform: none;
+      }
+
+      .cta-btn:hover {
+        transform: none;
+      }
+
+      .venue-card:hover {
+        transform: none;
+      }
+
+      .event-icon {
+        transition: none;
+      }
+
+      .scratch-wrapper:hover .event-icon {
+        transform: none;
+      }
+
+      .event-icon::before,
+      .event-icon::after {
+        animation: none !important;
+      }
+
+      .confetti-piece {
+        animation: none !important;
+        opacity: 0 !important;
+        visibility: hidden;
+      }
+
+      .fireworks-overlay {
+        display: none !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div id="lang-toggle" role="group" aria-label="Choose language">
+    <button type="button" class="lang-btn active" id="btn-en" aria-pressed="true" lang="en">EN</button>
+    <button type="button" class="lang-btn" id="btn-hi" aria-pressed="false" lang="hi">हिंदी</button>
+  </div>
+  <div id="lang-live" class="visually-hidden" aria-live="polite"></div>
+  <audio id="invite-music" preload="auto" playsinline webkit-playsinline loop>
+    <source src="audio/bg.mp3" type="audio/mpeg">
+  </audio>
+  <div id="music-control" inert aria-hidden="true">
+    <button type="button" class="music-btn music-muted" id="btn-music" tabindex="-1" aria-pressed="false"
+      data-aria-start-en="Start background music" data-aria-start-hi="पृष्ठभूमि संगीत चालू करें"
+      data-aria-mute-en="Mute background music" data-aria-mute-hi="संगीत म्यूट करें"
+      data-aria-unmute-en="Unmute background music" data-aria-unmute-hi="संगीत अनम्यूट करें">
+      <img class="music-icon-on" src="icons/music_play.gif" alt="" width="26" height="26" decoding="async"
+        fetchpriority="low" aria-hidden="true">
+      <svg class="music-icon-muted" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+        <path fill="currentColor"
+          d="M16.5 12A4.5 4.5 0 0014 7.97v2.21l2.45 2.45c.03-.2.05-.41.05-.63zm2.5 0c0 .94-.2 1.82-.54 2.64l1.51 1.51A8.4 8.4 0 0021 12c0-4.28-2.99-7.86-7-8.77v2.06c2.89.86 5 3.54 5 6.71zM4.27 3L3 4.27 7.73 9H3v6h4l5 5v-6.73l4.25 4.25A6.96 6.96 0 0114.51 19H12v2.06c1.38-.31 2.63-.95 3.69-1.81L19.73 21 21 19.73l-9-9L4.27 3zM12 4L9.91 6.09 12 8.18V4z" />
+      </svg>
+    </button>
+  </div>
+  <div id="fireworks-overlay" class="fireworks-overlay" aria-hidden="true"></div>
+
+  <!-- ══════════ HERO ══════════ -->
+  <section id="hero">
+    <div class="hero-glow"></div>
+    <div class="hero-petals" id="petalContainer"></div>
+
+    <!-- Rajput merlon + triple shikhara crown; Jain diamond band -->
+    <svg
+      style="position:absolute;top:0;left:50%;transform:translateX(-50%);width:min(680px,100%);pointer-events:none;opacity:0.62;"
+      viewBox="0 0 680 130" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0,130 L0,88 L680,88 L680,130Z" fill="rgba(155,28,46,0.14)" stroke="rgba(201,146,42,0.4)"
+        stroke-width="1.2" />
+      <path
+        d="M0,88 L0,72 L24,72 L24,56 L48,56 L48,72 L72,72 L72,52 L96,52 L96,72 L120,72 L120,56 L144,56 L144,72 L168,72 L168,52 L192,52 L192,72 L216,72 L216,56 L240,56 L240,72 L264,72 L264,52 L288,52 L288,72 L312,72 L312,56 L336,56 L336,72 L360,72 L360,52 L384,52 L384,72 L408,72 L408,56 L432,56 L432,72 L456,72 L456,52 L480,52 L480,72 L504,72 L504,56 L528,56 L528,72 L552,72 L552,52 L576,52 L576,72 L600,72 L600,56 L624,56 L624,72 L648,72 L648,52 L672,52 L672,72 L680,72 L680,88 L0,88Z"
+        fill="rgba(155,28,46,0.1)" stroke="rgba(201,146,42,0.35)" stroke-width="0.9" />
+      <!-- Triple nagara-style peaks -->
+      <path d="M130,72 L170,12 L210,72Z" fill="rgba(155,28,46,0.12)" stroke="rgba(201,146,42,0.45)" stroke-width="1.1"
+        stroke-linejoin="round" />
+      <path d="M270,72 L340,0 L410,72Z" fill="rgba(155,28,46,0.15)" stroke="rgba(201,146,42,0.5)" stroke-width="1.2"
+        stroke-linejoin="round" />
+      <path d="M470,72 L510,12 L550,72Z" fill="rgba(155,28,46,0.12)" stroke="rgba(201,146,42,0.45)" stroke-width="1.1"
+        stroke-linejoin="round" />
+      <line x1="170" y1="12" x2="170" y2="0" stroke="rgba(232,192,104,0.65)" stroke-width="1.2" />
+      <line x1="340" y1="0" x2="340" y2="-12" stroke="rgba(232,192,104,0.75)" stroke-width="1.4" />
+      <line x1="510" y1="12" x2="510" y2="0" stroke="rgba(232,192,104,0.65)" stroke-width="1.2" />
+      <circle cx="340" cy="-14" r="5" fill="#E8C068" opacity="0.85" />
+      <!-- Jain diamond lattice band -->
+      <g stroke="rgba(201,146,42,0.38)" stroke-width="0.5" fill="none">
+        <polygon points="44,102 52,110 44,118 36,110" />
+        <polygon points="68,102 76,110 68,118 60,110" />
+        <polygon points="92,102 100,110 92,118 84,110" />
+        <polygon points="116,102 124,110 116,118 108,110" />
+        <polygon points="140,102 148,110 140,118 132,110" />
+        <polygon points="164,102 172,110 164,118 156,110" />
+        <polygon points="188,102 196,110 188,118 180,110" />
+        <polygon points="212,102 220,110 212,118 204,110" />
+        <polygon points="236,102 244,110 236,118 228,110" />
+        <polygon points="260,102 268,110 260,118 252,110" />
+        <polygon points="284,102 292,110 284,118 276,110" />
+        <polygon points="308,102 316,110 308,118 300,110" />
+        <polygon points="332,102 340,110 332,118 324,110" />
+        <polygon points="356,102 364,110 356,118 348,110" />
+        <polygon points="380,102 388,110 380,118 372,110" />
+        <polygon points="404,102 412,110 404,118 396,110" />
+        <polygon points="428,102 436,110 428,118 420,110" />
+        <polygon points="452,102 460,110 452,118 444,110" />
+        <polygon points="476,102 484,110 476,118 468,110" />
+        <polygon points="500,102 508,110 500,118 492,110" />
+        <polygon points="524,102 532,110 524,118 516,110" />
+        <polygon points="548,102 556,110 548,118 540,110" />
+        <polygon points="572,102 580,110 572,118 564,110" />
+        <polygon points="596,102 604,110 596,118 588,110" />
+        <polygon points="620,102 628,110 620,118 612,110" />
+        <polygon points="644,102 652,110 644,118 636,110" />
+      </g>
+      <!-- Garland accents along parapet -->
+      <g fill="rgba(240,165,0,0.5)">
+        <circle cx="120" cy="78" r="4" />
+        <circle cx="240" cy="78" r="4" />
+        <circle cx="340" cy="78" r="5" />
+        <circle cx="440" cy="78" r="4" />
+        <circle cx="560" cy="78" r="4" />
+      </g>
+    </svg>
+
+    <!-- Bottom kolam / temple silhouette strip -->
+    <svg style="position:absolute;bottom:0;left:0;width:100%;pointer-events:none;opacity:0.38;" viewBox="0 0 1200 60"
+      preserveAspectRatio="none">
+      <line x1="0" y1="38" x2="1200" y2="38" stroke="rgba(201,146,42,0.5)" stroke-width="1" />
+      <g fill="rgba(201,146,42,0.32)" stroke="rgba(201,146,42,0.4)" stroke-width="0.4">
+        <path d="M0,60 L0,38 L11,26 L22,38 L22,60Z" />
+        <path d="M24,60 L24,32 L35,20 L46,32 L46,60Z" />
+        <path d="M48,60 L48,38 L59,26 L70,38 L70,60Z" />
+        <path d="M72,60 L72,32 L83,20 L94,32 L94,60Z" />
+        <path d="M96,60 L96,38 L107,26 L118,38 L118,60Z" />
+        <path d="M120,60 L120,32 L131,20 L142,32 L142,60Z" />
+        <path d="M144,60 L144,38 L155,26 L166,38 L166,60Z" />
+        <path d="M168,60 L168,32 L179,20 L190,32 L190,60Z" />
+        <path d="M192,60 L192,38 L203,26 L214,38 L214,60Z" />
+        <path d="M216,60 L216,32 L227,20 L238,32 L238,60Z" />
+        <path d="M240,60 L240,38 L251,26 L262,38 L262,60Z" />
+        <path d="M264,60 L264,32 L275,20 L286,32 L286,60Z" />
+        <path d="M288,60 L288,38 L299,26 L310,38 L310,60Z" />
+        <path d="M312,60 L312,32 L323,20 L334,32 L334,60Z" />
+        <path d="M336,60 L336,38 L347,26 L358,38 L358,60Z" />
+        <path d="M360,60 L360,32 L371,20 L382,32 L382,60Z" />
+        <path d="M384,60 L384,38 L395,26 L406,38 L406,60Z" />
+        <path d="M408,60 L408,32 L419,20 L430,32 L430,60Z" />
+        <path d="M432,60 L432,38 L443,26 L454,38 L454,60Z" />
+        <path d="M456,60 L456,32 L467,20 L478,32 L478,60Z" />
+        <path d="M480,60 L480,38 L491,26 L502,38 L502,60Z" />
+        <path d="M504,60 L504,32 L515,20 L526,32 L526,60Z" />
+        <path d="M528,60 L528,38 L539,26 L550,38 L550,60Z" />
+        <path d="M552,60 L552,32 L563,20 L574,32 L574,60Z" />
+        <path d="M576,60 L576,38 L587,26 L598,38 L598,60Z" />
+        <path d="M600,60 L600,32 L611,20 L622,32 L622,60Z" />
+        <path d="M624,60 L624,38 L635,26 L646,38 L646,60Z" />
+        <path d="M648,60 L648,32 L659,20 L670,32 L670,60Z" />
+        <path d="M672,60 L672,38 L683,26 L694,38 L694,60Z" />
+        <path d="M696,60 L696,32 L707,20 L718,32 L718,60Z" />
+        <path d="M720,60 L720,38 L731,26 L742,38 L742,60Z" />
+        <path d="M744,60 L744,32 L755,20 L766,32 L766,60Z" />
+        <path d="M768,60 L768,38 L779,26 L790,38 L790,60Z" />
+        <path d="M792,60 L792,32 L803,20 L814,32 L814,60Z" />
+        <path d="M816,60 L816,38 L827,26 L838,38 L838,60Z" />
+        <path d="M840,60 L840,32 L851,20 L862,32 L862,60Z" />
+        <path d="M864,60 L864,38 L875,26 L886,38 L886,60Z" />
+        <path d="M888,60 L888,32 L899,20 L910,32 L910,60Z" />
+        <path d="M912,60 L912,38 L923,26 L934,38 L934,60Z" />
+        <path d="M936,60 L936,32 L947,20 L958,32 L958,60Z" />
+        <path d="M960,60 L960,38 L971,26 L982,38 L982,60Z" />
+        <path d="M984,60 L984,32 L995,20 L1006,32 L1006,60Z" />
+        <path d="M1008,60 L1008,38 L1019,26 L1030,38 L1030,60Z" />
+        <path d="M1032,60 L1032,32 L1043,20 L1054,32 L1054,60Z" />
+        <path d="M1056,60 L1056,38 L1067,26 L1078,38 L1078,60Z" />
+        <path d="M1080,60 L1080,32 L1091,20 L1102,32 L1102,60Z" />
+        <path d="M1104,60 L1104,38 L1115,26 L1126,38 L1126,60Z" />
+        <path d="M1128,60 L1128,32 L1139,20 L1150,32 L1150,60Z" />
+        <path d="M1152,60 L1152,38 L1163,26 L1174,38 L1174,60Z" />
+        <path d="M1176,60 L1176,32 L1187,20 L1198,32 L1198,60Z" />
+      </g>
+    </svg>
+
+    <div class="hero-content">
+      <span class="hero-om">ॐ</span>
+      <p class="hero-tagline" data-en="Shubh Vivah — Mangal Utsav" data-hi="शुभ विवाह — मंगल उत्सव">Shubh Vivah — Mangal
+        Utsav</p>
+
+      <div class="hero-ganesh-frame">
+        <!-- Openclipart Lord Ganapati_4 (public domain), gsagri04: openclipart.org/detail/173903 -->
+        <svg class="hero-ganesh-art hero-deity-art" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 302.68 375.01"
+          preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false">
+          <g transform="translate(-72.384 -3.3092)">
+            <g transform="matrix(.24970 0 0 .24970 186.32 67.369)" fill="#d45500">
+              <path style="opacity:.54545;fill:#d45500"
+                d="m-254.29-64.781c87.76 5.794 177.72-27.495 258.71 59.247-45.771 1.8678-76.86-35.413-138.71 9.3247 20.42 177.47 47.678 126.49 114.29 220-199.17-12.6-135.24-255.77-234.29-288.57z" />
+              <path style="opacity:.54545;fill:#d45500"
+                d="m630.13-59.066c-87.759 14.03-177.71-16.743-267.28 39.247 49.092 9.7746 98.183-8.9371 147.28 29.325-35.93 178.96-48.53 139.34-114.28 220 199.17-12.6 135.24-255.78 234.28-288.58z" />
+              <path style="opacity:.54545;fill:#d45500"
+                d="m17.143-81.924c3.3708-3.3676 277.56-37.714 331.43 60-109.52-34.337-219.05-27.157-328.57-8.571-8.782-16.431-10.496-33.505-2.857-51.429z" />
+              <path style="opacity:.54545;fill:#d45500"
+                d="m41.737-154.36c8.6614 0.77895 218.44 3.2334 281.74 72.264-109.53-34.334-169.36-39.424-278.89-20.834-20.251-17.143-9.9549-34.286-2.8571-51.429z" />
+              <path style="opacity:.54545;fill:#d45500"
+                d="m168.86-256.55c39.903 30.576 60.816 63.219 61.68 99.725h-117.14c4.319-38.701 8.815-62.507 55.463-99.725z" />
+              <path style="opacity:.54545;fill:#d45500"
+                d="m29.473 26.657 101.96 95.454h-85.714l8.9607-58.225z" />
+              <path style="opacity:.54545;fill:#d45500"
+                d="m150.79-25.874h16.608c2.9493 21.218 5.8986 41.35 8.848 43.418 4.6261 3.2436 9.2522-22.865 13.878-43.418h13.985v57.625c-11.111 11.722-20.392 26.496-53.319 1.8589z" />
+              <path style="opacity:.54545;fill:#d45500"
+                d="m108.39 244.35c-16.271 88.385-25.843 179.09 42.575 249.91 72.832 29.791 145.66 17.294 218.5-11.987 62.797-31.579 125.23-50.86 178.9-32.268 2.8587 10.828 7.2511 21.655-3.0878 32.483-76.22-9.6283-125.18 23.289-184.49 47.48-84.343 40.763-168.69 42.139-253.03 0.99212-61.528-47.64-81.751-133.94-56.767-219.55-22.734 4.6686-68.133 16.341-96.279 10.388 23-33.919 99.936-100.26 153.67-77.438z" />
+              <path style="opacity:.54545;fill:#d45500"
+                d="m322.71 244.15c10.691 18.756 15.391 37.513 8.9992 56.269l-21.932 19.425c4.5169 37.936 27.89 49.916 59.87 62.495l208.83-0.61773 22.259 13.626c22.781 1.5712 45.793 3.6053 66.743 1.5141 12.193 9.128 9.502 18.256 6.846 27.384-9.0566 12.434-19.902 14.133-30.822 15.385 0.0541 14.41-8.5598 24.485-23.716 31.29-7.5861 4.3378-13.348 1.3795-19.074-1.7226-2.956-14.795-5.9153-29.59-7.0151-44.384l-220.45 1.8701c-56.015-17.413-101.83-43.61-136-84.051-46.018-71.666 32.661-126.45 85.458-98.482z" />
+              <path style="opacity:.54545;fill:#d45500"
+                d="m-155.13 292.81c52.052-1.3064 63.322 17.571 76.502 42.433 11.404 21.511 6.7917 35.136-3.8505 56.414 14.351-9.9091 39.326-6.7507 48.715 6.1248 15.069 27.173 11.413 70.302-8.5641 105.45-26.2 30.778-60.378 35.842-78.6 31.581 4.4578-18.384 51.338-48.058 32.915-88.706-14.366 19.556-29.345 26.82-43.097 26.45-9.1871-3.5063-10.318-10.465-8.095-18.861 13.756-16.785 26.73-45.324 20.379-68.178-5.3048-19.088-24.394-43.089-43.963-39.998-19.219 3.036-25.376 31.555-28.965 50.678-6.0977 32.491 2.2491 65.392 14.645 98.088 8.7352 23.967 57.229 41.622 44.748 64.676-7.2443 13.381-33.006 4.7026-45.631-1.2274-77.339-47.928-122.54-255.53 22.863-264.93z" />
+              <path style="opacity:.54545;fill:#d45500"
+                d="m412.42 264.35c9.0012-7.407 18.002-3.739 27.004 0-1.4019 75.519-10.106 81.011-68.736 95.74 13.911-22.941 27.822-53.19 41.733-95.74z" />
+              <path style="opacity:.54545;fill:#d45500"
+                d="m672.3 571.93c-17.53 9.7734-26.096 5.2038-34.31 0.0723-15.78-18.991-18.491-40.267-52.921-43.273-33.563-0.89058-48.589 13.28-59.816 30.538l74.117 2.2202c2.4741 9.2124 11.467 12.721-0.0375 34.164l-132.9 0.10745c-6.2426-41.204 42.466-81.505 104.01-119.41 40.652 16.48 93.85 64.296 101.86 95.585z" />
+              <path style="opacity:.54545;fill:#d45500"
+                d="m-412.24 608.92c63.69-62.727 159.48-71.742 252.45-33.281 73.196 25.749 101.81 47.666 133.36 86.201l-157.86-47.9c-57.56-18.105-138.7 18.628-173.92 53.668-31.091 39.296-17.2 130.36 78.587 218.98 46.838 29.138 99.118 39.156 212.81 54.368l212.16 4.4858c72.432 9.0774 82.488 42.412 97.039 73.999-22.456-15.602-33.874-37.09-91.283-34.051l-222.06 11.15c-81.09-4.62-162.17-7.22-243.26-51.92-182.8-98.47-157.72-268-98.03-335.71z" />
+              <path style="opacity:.54545;fill:#d45500"
+                d="m216.72 596.51c12.579-3.4091 24.5-4.5051 41.425-14.535 9.2542 21.905 11.237 37.33 0.92259 51.9-68.98 67.01-157.57 115.58-239.84 129.45 55.172-47.19 128.96-81.02 197.49-166.82z" />
+              <path style="opacity:.54545;fill:#d45500" transform="translate(11.624 -19.761)"
+                d="m163.9 776.87c0 16.05-14.312 29.06-31.966 29.06-17.655 0-31.966-13.011-31.966-29.06 0-16.05 14.312-29.06 31.966-29.06 17.655 0 31.966 13.011 31.966 29.06z" />
+              <path style="opacity:.54545;fill:#d45500"
+                d="m16.274 788.49c88.966 38.04 147.9 31.04 252.25-12.78-81.91 92.22-261.68 97.39-252.25 12.78z" />
+              <path style="opacity:.54545;fill:#d45500"
+                d="m362.67 759.43c54.812-77.496 110.07-133.48 188.66-147.69 111.82-20.227 210.95 60.725 204.23 161.64-7.5364 113.2-62.378 211.61-137.17 295.25-35.776 40.012-101.85 53.129-137.85 63.483 27.515-31.272 63.483-31.171 101.99-89.923 39.04-80.32 107.18-182.44 102.88-249.11-9.64-100.18-69.81-126.08-124.31-109.86-62.726 18.671-116.5 74.312-148.96 117.51-46.269 77.574-76.585 232.6-60.721 265.47 28.879 32.547 70.191 23.687 99.599 25.671-29.521 26.551-111.58 47.297-137.56 9.3859-58.327-85.105-0.71171-256.24 49.216-341.84z" />
+              <path style="opacity:.54545;fill:#d45500"
+                d="m-55.796 1010.5c193.47 37.661 208.1 107.99 234.81 181.34-71.898-50.474-112.58-119.68-239.46-137.16-35.63-15.499-19.134-44.091 4.6497-44.172z" />
+              <path style="opacity:.54545;fill:#d45500"
+                d="m237.13 1115.1 34.119-43.18c34.002 13.845 31 24.357 20.818 43.112l-17.74 16.341 1.2792 65.733 150.19-3.8417c32.746 18.771 23.676 35.723-0.35327 52.025l-202.26-4.6496c-24.691-46.038-3.2668-85.489 13.949-125.54z" />
+              <path style="opacity:.54545;fill:#d45500"
+                d="m310.64 26.657-101.96 95.454h85.714l-8.9607-58.225z" />
+            </g>
+          </g>
+        </svg>
+        <svg class="hero-jain-art hero-deity-art" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 109.469 185.201"
+          preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false">
+          <g id="g3">
+            <path fill="#d45500"
+              d="M57.584,118.416c-9.891,0-17.938,8.047-17.938,17.938c0,9.891,8.047,17.938,17.938,17.938   c9.891,0,17.938-8.047,17.938-17.938C75.522,126.463,67.475,118.416,57.584,118.416z M57.005,153.263   c-0.106-2.531-0.138-5.065-0.072-7.6c-0.281,2.519-0.659,5.036-1.113,7.536c-1.093-0.114-2.154-0.334-3.176-0.646   c0.552-2.478,1.183-4.944,1.904-7.37c-0.924,2.358-1.939,4.681-3.025,6.969c-1.017-0.392-1.984-0.877-2.896-1.448   c1.178-2.246,2.42-4.452,3.744-6.604c-1.502,2.031-3.083,4.009-4.727,5.939c-0.875-0.637-1.684-1.354-2.421-2.143   c1.713-1.863,3.484-3.677,5.32-5.418c-1.978,1.58-4.023,3.09-6.108,4.531c-0.679-0.836-1.28-1.737-1.792-2.694   c2.144-1.365,4.327-2.659,6.55-3.866c-2.321,1.016-4.677,1.94-7.067,2.794c-0.438-0.979-0.783-2.007-1.029-3.074   c2.423-0.758,4.857-1.438,7.326-2.024c-2.5,0.375-5.018,0.654-7.547,0.856c-0.137-0.864-0.228-1.743-0.228-2.646   c0-0.195,0.023-0.385,0.029-0.579c2.532-0.106,5.066-0.138,7.6-0.072c-2.519-0.281-5.035-0.659-7.536-1.113   c0.114-1.093,0.334-2.154,0.646-3.176c2.477,0.552,4.943,1.184,7.371,1.903c-2.359-0.925-4.682-1.938-6.97-3.024   c0.392-1.017,0.877-1.985,1.449-2.897c2.246,1.178,4.452,2.42,6.604,3.744c-2.031-1.502-4.008-3.083-5.939-4.727   c0.637-0.874,1.354-1.684,2.143-2.421c1.864,1.714,3.677,3.484,5.418,5.319c-1.579-1.977-3.089-4.023-4.531-6.107   c0.836-0.679,1.737-1.28,2.693-1.792c1.364,2.144,2.66,4.325,3.868,6.551c-1.016-2.321-1.94-4.677-2.795-7.068   c0.979-0.438,2.007-0.782,3.074-1.029c0.757,2.422,1.438,4.856,2.025,7.327c-0.376-2.5-0.654-5.02-0.857-7.549   c0.864-0.136,1.744-0.228,2.646-0.228c0.195,0,0.385,0.022,0.578,0.029c0.106,2.532,0.139,5.066,0.072,7.6   c0.281-2.519,0.659-5.035,1.114-7.536c1.093,0.114,2.154,0.334,3.176,0.646c-0.553,2.477-1.185,4.944-1.904,7.371   c0.924-2.358,1.939-4.682,3.024-6.97c1.018,0.392,1.985,0.877,2.897,1.449c-1.177,2.246-2.42,4.452-3.743,6.603   c1.501-2.029,3.082-4.007,4.726-5.938c0.874,0.637,1.685,1.354,2.421,2.143c-1.713,1.863-3.484,3.677-5.319,5.417   c1.977-1.578,4.022-3.089,6.106-4.531c0.68,0.837,1.281,1.738,1.793,2.695c-2.145,1.364-4.326,2.659-6.55,3.866   c2.32-1.017,4.676-1.94,7.066-2.795c0.438,0.98,0.783,2.008,1.03,3.075c-2.422,0.758-4.857,1.437-7.326,2.025   c2.5-0.375,5.018-0.654,7.547-0.858c0.137,0.865,0.229,1.745,0.229,2.647c0,0.195-0.022,0.385-0.029,0.578   c-2.531,0.106-5.065,0.139-7.6,0.072c2.519,0.28,5.036,0.658,7.536,1.113c-0.113,1.093-0.334,2.154-0.646,3.177   c-2.478-0.554-4.943-1.185-7.37-1.905c2.358,0.925,4.681,1.94,6.969,3.025c-0.392,1.018-0.877,1.985-1.448,2.897   c-2.246-1.177-4.452-2.42-6.604-3.743c2.029,1.5,4.008,3.081,5.939,4.725c-0.637,0.875-1.354,1.685-2.143,2.422   c-1.863-1.713-3.677-3.484-5.419-5.32c1.58,1.978,3.091,4.023,4.532,6.108c-0.837,0.679-1.738,1.28-2.694,1.792   c-1.365-2.145-2.66-4.326-3.868-6.551c1.017,2.322,1.941,4.678,2.795,7.068c-0.979,0.438-2.007,0.782-3.073,1.029   c-0.758-2.423-1.438-4.857-2.025-7.326c0.375,2.498,0.654,5.017,0.857,7.548c-0.865,0.136-1.744,0.228-2.646,0.228   C57.389,153.292,57.199,153.27,57.005,153.263z" />
+          </g>
+          <polygon fill="none" stroke="#d45500" stroke-width="2" stroke-miterlimit="10"
+            points="76.665,1 36.035,1 19.719,39 34.755,83.333 4.684,162 108.016,162 77.944,83.333 92.979,39" />
+          <g id="g45">
+            <circle fill="#d45500" stroke="#d45500" stroke-miterlimit="10" cx="44.943" cy="24.292" r="2.063" />
+            <circle fill="#d45500" stroke="#d45500" stroke-miterlimit="10" cx="56.35" cy="24.292" r="2.063" />
+            <circle fill="#d45500" stroke="#d45500" stroke-miterlimit="10" cx="67.756" cy="24.292" r="2.063" />
+            <circle fill="#d45500" stroke="#d45500" stroke-miterlimit="10" cx="56.35" cy="7.792" r="2.063" />
+          </g>
+          <g id="g55">
+            <path fill="#d45500"
+              d="M76.665,1.177c0.236,2.251-0.545,4.586-1.87,6.483c-1.342,1.904-3.159,3.441-5.157,4.612   c-4.015,2.359-8.688,3.366-13.288,3.394c-4.6-0.025-9.272-1.032-13.289-3.391c-1.998-1.17-3.814-2.708-5.157-4.613   c-1.323-1.898-2.106-4.233-1.867-6.485c0.215,2.244,1.213,4.277,2.644,5.882c1.417,1.625,3.216,2.874,5.131,3.847   c3.864,1.915,8.222,2.769,12.54,2.761c4.319,0.011,8.677-0.843,12.542-2.758c1.915-0.974,3.715-2.222,5.132-3.848   C75.453,5.455,76.452,3.422,76.665,1.177z" />
+          </g>
+          <path fill="none" stroke="#d45500" stroke-miterlimit="10"
+            d="M62.838,113.667V83.395c0-1.415-1.931-2.563-4.313-2.563  c-2.382,0-4.313,1.147-4.313,2.563v30.271" />
+          <path fill="none" stroke="#d45500" stroke-miterlimit="10"
+            d="M45.588,114.917v-27.02c0-1.415,1.931-2.563,4.313-2.563  c2.383,0,4.313,1.147,4.313,2.563" />
+          <path fill="none" stroke="#d45500" stroke-miterlimit="10"
+            d="M45.588,95.351c0-1.416-2.685-2.685-5.066-2.685  s-4.313,1.147-4.313,2.563v42.123c0,11.877,9.629,21.506,21.507,21.506c11.879,0,21.508-9.629,21.508-21.506v-27.187  c0-2.125,1.5-4.25,3-6c-10.125-3.375-10.762,13.75-10.762,13.75v-26.72c0-1.415-1.932-2.563-4.313-2.563s-4.313,1.147-4.313,2.563" />
+          <path fill="#d45500"
+            d="M63.283,132.989h-0.085h-3.844h-0.086h-0.531c-0.158-0.531-0.327-0.994-0.503-1.414l0.381-0.828  l-0.395-0.856l-0.389,0.843c-0.119-0.213-0.242-0.407-0.369-0.575c-0.477-0.629-1.002-0.944-1.578-0.944  c-0.365,0-0.685,0.15-0.958,0.451c-0.344,0.383-0.517,0.935-0.517,1.655c0,0.61,0.121,1.166,0.362,1.669h-0.677H54.01h-2.065  l0.333,0.915h0.451v1.584c0,0.82-0.194,1.23-0.582,1.23c-0.213,0-0.482-0.163-0.807-0.489c0.186-0.154,0.326-0.351,0.418-0.586  c0.093-0.236,0.14-0.514,0.14-0.831c0-0.55-0.094-0.991-0.281-1.324s-0.433-0.499-0.737-0.499c-0.261,0-0.533,0.124-0.816,0.373  l0.264,0.825c0.356-0.426,0.646-0.638,0.869-0.638c0.127,0,0.235,0.075,0.325,0.226c0.09,0.15,0.135,0.339,0.135,0.566  c0,0.36-0.111,0.669-0.332,0.925c-0.222,0.255-0.515,0.413-0.878,0.474l0.332,0.844c0.148-0.069,0.26-0.104,0.335-0.104  c0.073,0,0.167,0.046,0.281,0.139s0.2,0.231,0.259,0.419c0.06,0.187,0.089,0.383,0.089,0.589c0,0.365-0.063,0.651-0.187,0.857  s-0.259,0.309-0.404,0.309c-0.222,0-0.421-0.206-0.598-0.618c-0.177-0.412-0.292-0.932-0.343-1.559h-0.148  c0.049,0.828,0.187,1.547,0.412,2.154c0.226,0.607,0.495,0.912,0.808,0.912c0.241,0,0.438-0.156,0.589-0.468  c0.151-0.311,0.227-0.716,0.227-1.214c0-0.116-0.005-0.234-0.015-0.354c0.211,0.034,0.426-0.027,0.644-0.187v2.898l0.341,0.876  h0.125v-7.33h0.816h0.086h0.576v6.486l0.333,0.824h0.133v-7.311h0.814h0.085h2.12v1.514h-1.22c-0.235,0-0.402,0.062-0.5,0.187  c-0.099,0.125-0.147,0.339-0.147,0.645c0,0.468,0.191,1.131,0.573,1.99c-0.275,0.485-0.413,0.994-0.413,1.526  c0,0.383,0.061,0.764,0.18,1.144c0.12,0.38,0.301,0.764,0.542,1.15c0.48,0.772,1.084,1.419,1.811,1.938l0.216,0.154l0.039-0.271  c-0.364-0.231-0.69-0.489-0.978-0.772c-0.288-0.283-0.537-0.593-0.747-0.928c-0.419-0.67-0.629-1.316-0.629-1.939  c0-0.541,0.127-0.988,0.38-1.343s0.523-0.531,0.811-0.531c0.15,0,0.271,0.08,0.364,0.241c0.094,0.161,0.14,0.368,0.14,0.622  c0,0.219-0.057,0.466-0.17,0.74c-0.114,0.275-0.285,0.578-0.513,0.908l0.342,0.729c0.184-0.322,0.322-0.65,0.414-0.985  s0.138-0.681,0.138-1.037c0-0.49-0.102-0.947-0.306-1.372c-0.204-0.426-0.441-0.639-0.712-0.639c-0.297,0-0.562,0.161-0.793,0.483  c-0.13-0.274-0.229-0.522-0.294-0.744c-0.064-0.221-0.098-0.413-0.098-0.576c0-0.133,0.029-0.234,0.088-0.303  s0.146-0.104,0.263-0.104h1.649l-0.074-2.428h0.757h0.086h0.869c0.083,0.36,0.125,0.699,0.125,1.018c0,0.52-0.047,0.928-0.14,1.224  c-0.141-0.146-0.265-0.219-0.374-0.219c-0.093,0-0.162,0.055-0.209,0.164s-0.069,0.273-0.069,0.493c0,0.373,0.106,0.885,0.32,1.533  c0.106,0.321,0.259,0.729,0.457,1.221c0.197,0.491,0.441,1.068,0.729,1.729l0.087-0.22c-0.141-0.313-0.295-0.678-0.462-1.095  c-0.167-0.416-0.348-0.883-0.542-1.397c0.127-0.263,0.252-0.668,0.374-1.218c0.283,0.236,0.531,0.354,0.745,0.354  c0.154,0,0.372-0.152,0.653-0.458v3.376l0.332,0.824h0.134v-7.33h0.813h0.085h0.577v6.435l0.355,0.896h0.11v-7.33h0.898v-0.915  H63.283z M56.036,132.989h-0.085h-0.885c-0.125-0.438-0.187-0.887-0.187-1.347c0-0.516,0.09-0.902,0.27-1.162  c0.18-0.261,0.451-0.391,0.813-0.391c0.479,0,0.934,0.242,1.362,0.726c0.43,0.482,0.833,1.207,1.211,2.174H56.036z M61.919,135.804  c0,0.254-0.054,0.48-0.16,0.68c-0.107,0.2-0.251,0.3-0.431,0.3c-0.181,0-0.414-0.107-0.7-0.322c0.053-0.489,0.08-0.903,0.08-1.243  c0-0.468-0.035-0.906-0.104-1.313h1.315V135.804z" />
+          <g transform="matrix(0.19314112,0,0,0.21303419,-16.776543,-44.563248)">
+            <g transform="matrix(0.8683724,0,0,0.91099681,61.177146,-165.75497)">
+              <path fill="#d45500" fill-rule="evenodd" clip-rule="evenodd"
+                d="m 281.841,628.615 c 35.159,0 70.317,0 106.678,0 0,-9.189 0.246,-18.209 -0.062,-27.207 -0.354,-10.358 4.303,-17.18 13.357,-21.767 17.44,-8.835 35.545,-6.922 47.312,5.362 -3.794,0 -7.809,-0.883 -11.24,0.158 -12.269,3.727 -17.436,5.359 -17.252,21.415 0.459,40.41 -0.375,80.837 0.41,121.235 0.331,17.137 -7.054,29.45 -19.064,39.859 -21.398,18.545 -43.846,18.052 -70.018,7.988 -14.643,-5.63 -26.816,-13.667 -33.648,-28.302 -0.769,-1.646 -1.484,-3.331 -2.041,-5.059 -0.307,-0.944 -0.23,-2.011 -0.451,-4.33 3.54,3.974 6.049,7.343 9.1,10.116 16.373,14.892 35.605,18.85 56.613,13.268 12.34,-3.28 24.816,-15.548 25.523,-35.128 0.242,-6.698 -0.102,-13.453 -0.102,-20.707 -15.32,0 -29.971,0 -45.209,0 0.652,1.624 1.058,2.81 1.594,3.933 3.15,6.61 5.064,13.486 0.455,19.986 -3.396,4.793 -12.846,8.799 -24.308,3.712 -11.94,-5.298 -20.89,-19.398 -19.72,-31.929 1.023,-10.951 8.011,-17.496 18.994,-17.533 19.555,-0.069 39.11,-0.02 58.666,-0.02 2.82,0 5.64,0 8.982,0 0,-11.194 0,-21.739 0,-33.01 -31.459,0 -62.895,0 -93.958,0 -3.786,-7.303 -7.199,-13.893 -10.613,-20.479 0.002,-0.516 0.002,-1.04 0.002,-1.561 z" />
+              <path fill="#d45500" fill-rule="evenodd" clip-rule="evenodd"
+                d="m 297.049,582.112 c 0,0 11.668,22.5 38.168,22.5 26.5,0 39.666,-22.5 39.666,-22.5 0,0 -0.333,35.833 -38.916,35.833 -38.584,0 -38.918,-35.833 -38.918,-35.833 z" />
+              <ellipse cx="335.58301" cy="586.45898" rx="13.5" ry="9.625" fill="#d45500" fill-rule="evenodd"
+                clip-rule="evenodd" />
+            </g>
+          </g>
+        </svg>
+        <div class="hero-names">
+          <span class="hero-name-first" data-en="Jayant" data-hi="जयन्त">Jayant</span>
+          <span class="hero-amp" data-en="✦ &amp; ✦" data-hi="✦ और ✦">✦ &amp; ✦</span>
+          <span class="hero-name-second" data-en="Ujjwala" data-hi="उज्जवला">Ujjwala</span>
+        </div>
+      </div>
+
+      <div class="marigold-div" style="margin-top:1.2rem;">
+        <div class="marigold-line"></div>
+        <span style="color:var(--saffron);font-size:1.2rem;">❁</span>
+        <div class="marigold-line r"></div>
+      </div>
+
+      <p class="hero-date" data-en="5, 6 & 7 May 2026 · Batabari" data-hi="५, ६ व ७ मई २०२६ · बताबारी">5, 6 & 7 May 2026 · Batabari
+      </p>
+      <p class="hero-subtitle" data-en="Two souls united by destiny —<br>come witness their sacred vows"
+        data-hi="भाग्य से बंधी दो आत्माएँ —<br>उनके पवित्र संकल्पों के साक्षी बनें">
+        Two souls united by destiny —<br>come witness their sacred vows
+      </p>
+      <span class="hero-hashtag">#UJwallaLove</span>
+      <a href="#invite" class="cta-btn" data-en="Celebrate With Us" data-hi="हमारे साथ उत्सव मनाइए">Celebrate With
+        Us</a>
+    </div>
+  </section>
+
+  <!-- ══════════ INVITATION ══════════ -->
+  <section id="invite">
+    <!-- Paisley side -->
+    <svg
+      style="position:absolute;left:0;top:50%;transform:translateY(-50%);width:90px;opacity:0.16;pointer-events:none;"
+      viewBox="0 0 90 280">
+      <path
+        d="M70,140 Q88,100 64,58 Q40,16 54,0 Q16,28 6,80 Q-2,132 26,140 Q-2,148 6,200 Q16,252 54,280 Q40,264 64,222 Q88,180 70,140Z"
+        fill="none" stroke="#C9922A" stroke-width="1.5" />
+      <path
+        d="M56,140 Q70,108 52,74 Q36,42 48,26 Q20,52 12,94 Q4,136 28,140 Q4,144 12,186 Q20,228 48,254 Q36,238 52,206 Q70,172 56,140Z"
+        fill="rgba(201,146,42,0.15)" />
+      <circle cx="44" cy="140" r="6" fill="rgba(232,99,26,0.45)" />
+    </svg>
+    <svg
+      style="position:absolute;right:0;top:50%;transform:translateY(-50%) scaleX(-1);width:90px;opacity:0.16;pointer-events:none;"
+      viewBox="0 0 90 280">
+      <path
+        d="M70,140 Q88,100 64,58 Q40,16 54,0 Q16,28 6,80 Q-2,132 26,140 Q-2,148 6,200 Q16,252 54,280 Q40,264 64,222 Q88,180 70,140Z"
+        fill="none" stroke="#C9922A" stroke-width="1.5" />
+      <path
+        d="M56,140 Q70,108 52,74 Q36,42 48,26 Q20,52 12,94 Q4,136 28,140 Q4,144 12,186 Q20,228 48,254 Q36,238 52,206 Q70,172 56,140Z"
+        fill="rgba(201,146,42,0.15)" />
+      <circle cx="44" cy="140" r="6" fill="rgba(232,99,26,0.45)" />
+    </svg>
+
+    <div class="section-inner">
+      <div class="section-heading fade-in">
+        <span class="section-tag" data-en="Mangalaacharanam" data-hi="मंगलाचरणम्">Mangalaacharanam</span>
+        <h2 class="section-title" data-en="A Sacred Celebration of Love" data-hi="प्रेम का पवित्र उत्सव">A Sacred
+          Celebration of Love</h2>
+        <div class="rangoli-div">
+          <div class="r-dot"></div>
+          <div class="r-line"></div>
+          <div class="r-diam"></div>
+          <div class="r-line" style="background:linear-gradient(to left,var(--gold),var(--saffron))"></div>
+          <div class="r-dot"></div>
+        </div>
+      </div>
+
+      <div class="invite-card fade-in" style="transition-delay:0.15s;">
+        <!-- Rajput stepped corbel + Jain diamond lattice corners -->
+        <svg style="position:absolute;top:0;left:0;width:56px;opacity:0.48;pointer-events:none;" viewBox="0 0 56 56"
+          aria-hidden="true">
+          <path d="M0,56V22h8V14h8V6h40V0H14v8H6v16H0Z" fill="rgba(201,146,42,0.14)" stroke="#C9922A"
+            stroke-width="0.85" stroke-linejoin="miter" />
+          <g fill="none" stroke="#C9922A" stroke-width="0.55">
+            <polygon points="12,28 18,34 12,40 6,34" />
+            <polygon points="24,16 30,22 24,28 18,22" />
+            <polygon points="36,8 42,14 36,20 30,14" />
+          </g>
+          <path d="M8,44h10M14,39v10" stroke="#E8631A" stroke-width="0.65" opacity="0.85" />
+        </svg>
+        <svg style="position:absolute;top:0;right:0;width:56px;opacity:0.48;pointer-events:none;transform:scaleX(-1);"
+          viewBox="0 0 56 56" aria-hidden="true">
+          <path d="M0,56V22h8V14h8V6h40V0H14v8H6v16H0Z" fill="rgba(201,146,42,0.14)" stroke="#C9922A"
+            stroke-width="0.85" stroke-linejoin="miter" />
+          <g fill="none" stroke="#C9922A" stroke-width="0.55">
+            <polygon points="12,28 18,34 12,40 6,34" />
+            <polygon points="24,16 30,22 24,28 18,22" />
+            <polygon points="36,8 42,14 36,20 30,14" />
+          </g>
+          <path d="M8,44h10M14,39v10" stroke="#E8631A" stroke-width="0.65" opacity="0.85" />
+        </svg>
+        <svg style="position:absolute;bottom:0;left:0;width:56px;opacity:0.48;pointer-events:none;transform:scaleY(-1);"
+          viewBox="0 0 56 56" aria-hidden="true">
+          <path d="M0,56V22h8V14h8V6h40V0H14v8H6v16H0Z" fill="rgba(201,146,42,0.14)" stroke="#C9922A"
+            stroke-width="0.85" stroke-linejoin="miter" />
+          <g fill="none" stroke="#C9922A" stroke-width="0.55">
+            <polygon points="12,28 18,34 12,40 6,34" />
+            <polygon points="24,16 30,22 24,28 18,22" />
+          </g>
+        </svg>
+        <svg style="position:absolute;bottom:0;right:0;width:56px;opacity:0.48;pointer-events:none;transform:scale(-1);"
+          viewBox="0 0 56 56" aria-hidden="true">
+          <path d="M0,56V22h8V14h8V6h40V0H14v8H6v16H0Z" fill="rgba(201,146,42,0.14)" stroke="#C9922A"
+            stroke-width="0.85" stroke-linejoin="miter" />
+          <g fill="none" stroke="#C9922A" stroke-width="0.55">
+            <polygon points="12,28 18,34 12,40 6,34" />
+            <polygon points="24,16 30,22 24,28 18,22" />
+          </g>
+        </svg>
+
+        <span class="invite-shubh" data-en="Shubh Vivah" data-hi="शुभ विवाह">Shubh Vivah</span>
+        <p class="invite-body"
+          data-en="With the blessings of the divine and the warmth of our families,<br>we joyfully invite you to witness the beginning of<br>a beautiful forever.<br><br>We humbly request the honour of your presence at the wedding celebrations of<br><span class='invite-highlight'>Jayant &amp; Ujjwala</span><br>three blessed days of joy, love and sacred rituals<br>set amidst the whispering forests and woodland glades of<br><span class='invite-highlight'>Batabari, West Bengal</span>.<br><br>Your blessings are their greatest treasure."
+          data-hi="ईश्वर के आशीर्वाद और परिवार के स्नेह के साथ,<br>हम आपको इस पवित्र मिलन के साक्षी बनने हेतु<br>सादर आमंत्रित करते हैं।<br><br>हम विनम्रतापूर्वक आपके सानिध्य का सम्मानपूर्वक निमंत्रण करते हैं<br><span class='invite-highlight'>जयन्त और उज्जवला</span> के विवाह उत्सव में।<br>तीन शुभ दिन, हँसी, प्रेम और संस्कारों से भरे,<br>घने वनों और वनप्रांतों की शांत छाया में बसे<br><span class='invite-highlight'>बताबारी, पश्चिम बंगाल</span> में।<br><br>आपका आशीर्वाद उनकी सबसे बड़ी निधि है।">
+          With the blessings of the divine and the warmth of our families,<br>
+          we joyfully invite you to witness the beginning of<br>
+          a beautiful forever.
+          <br><br>
+          We humbly request the honour of your presence at the wedding celebrations of<br>
+          <span class="invite-highlight">Jayant &amp; Ujjwala</span>.<br>
+          three blessed days of joy, love and sacred rituals<br>
+          set amidst the whispering forests and woodland glades of<br>
+          <span class="invite-highlight">Batabari, West Bengal</span>.
+          <br><br>
+          Your blessings are their greatest treasure.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ EVENTS ══════════ -->
+  <section id="events">
+    <!-- top border inverted -->
+    <svg
+      style="position:absolute;top:0;left:0;width:100%;pointer-events:none;opacity:0.28;transform:scaleY(-1);transform-origin:top;"
+      viewBox="0 0 1200 55" preserveAspectRatio="none">
+      <line x1="0" y1="38" x2="1200" y2="38" stroke="rgba(201,146,42,0.5)" stroke-width="1" />
+      <g fill="rgba(201,146,42,0.3)">
+        <path d="M0,60L0,38L11,26L22,38L22,60Z" />
+        <path d="M24,60L24,32L35,20L46,32L46,60Z" />
+        <path d="M48,60L48,38L59,26L70,38L70,60Z" />
+        <path d="M72,60L72,32L83,20L94,32L94,60Z" />
+        <path d="M96,60L96,38L107,26L118,38L118,60Z" />
+        <path d="M120,60L120,32L131,20L142,32L142,60Z" />
+        <path d="M144,60L144,38L155,26L166,38L166,60Z" />
+        <path d="M168,60L168,32L179,20L190,32L190,60Z" />
+        <path d="M192,60L192,38L203,26L214,38L214,60Z" />
+        <path d="M216,60L216,32L227,20L238,32L238,60Z" />
+        <path d="M240,60L240,38L251,26L262,38L262,60Z" />
+        <path d="M264,60L264,32L275,20L286,32L286,60Z" />
+        <path d="M288,60L288,38L299,26L310,38L310,60Z" />
+        <path d="M312,60L312,32L323,20L334,32L334,60Z" />
+        <path d="M336,60L336,38L347,26L358,38L358,60Z" />
+        <path d="M360,60L360,32L371,20L382,32L382,60Z" />
+        <path d="M384,60L384,38L395,26L406,38L406,60Z" />
+        <path d="M408,60L408,32L419,20L430,32L430,60Z" />
+        <path d="M432,60L432,38L443,26L454,38L454,60Z" />
+      </g>
+    </svg>
+
+    <div class="section-inner">
+      <div class="section-heading fade-in">
+        <span class="section-tag" style="color:var(--blush);" data-en="Utsav Karyakram" data-hi="उत्सव कार्यक्रम">Utsav
+          Karyakram</span>
+        <h2 class="section-title" style="color:var(--gold-lt);" data-en="Wedding Festivities" data-hi="विवाह उत्सव">
+          Wedding Festivities</h2>
+        <div class="rangoli-div">
+          <div class="r-dot" style="background:var(--gold-lt)"></div>
+          <div class="r-line" style="background:linear-gradient(to right,var(--gold-lt),var(--blush))"></div>
+          <div class="r-diam" style="background:var(--blush)"></div>
+          <div class="r-line" style="background:linear-gradient(to left,var(--gold-lt),var(--blush))"></div>
+          <div class="r-dot" style="background:var(--gold-lt)"></div>
+        </div>
+        <p class="events-scratch-hint" data-en="✦ Scratch to reveal · tap the card to flip ✦"
+          data-hi="✦ खरोंचें · कार्ड टैप कर पलटाएँ ✦">✦ Scratch to reveal · tap the card to flip ✦</p>
+      </div>
+
+      <div class="events-puzzle-grid-wrap fade-in" style="transition-delay:0.04s;">
+        <span id="events-puzzle-desc" class="visually-hidden"
+          data-en="Six festivities in a two-column grid: three rows of two cards each."
+          data-hi="छह कार्यक्रम दो स्तंभों में तीन पंक्तियों में व्यवस्थित हैं।">Six festivities in a two-column grid:
+          three rows of two cards each.</span>
+        <div class="events-cards-grid" aria-describedby="events-puzzle-desc">
+          <div class="puzzle-piece fade-in" style="transition-delay:0.05s;">
+            <div class="scratch-wrapper" data-index="0">
+              <div class="scratch-reveal"><span class="scratch-watermark" aria-hidden="true"></span>
+                <div class="event-flip-root">
+                  <div class="event-flip-track" tabindex="-1" role="button"
+                    data-aria-front-en="Tap the card to flip — dress code is on the other side"
+                    data-aria-front-hi="कार्ड टैप कर पलटाएँ — वेशभूषा दूसरी ओर है"
+                    data-aria-back-en="Tap the card to flip — date and time are on the other side"
+                    data-aria-back-hi="कार्ड टैप कर पलटाएँ — दिनांक व समय दूसरी ओर हैं">
+                    <div class="event-flip-face event-flip-front">
+                      <span class="event-icon event-icon-mela" aria-hidden="true"><img src="icons/mela.gif" alt=""
+                        width="42" height="42" decoding="async" fetchpriority="low"></span>
+                      <p class="event-name"></p>
+                      <p class="event-date"></p>
+                      <div class="event-accent"><span></span><span></span><span></span></div>
+                    </div>
+                    <div class="event-flip-face event-flip-back">
+                      <span class="event-icon event-icon-mela" aria-hidden="true"><img src="icons/mela.gif" alt=""
+                        width="42" height="42" decoding="async" fetchpriority="low"></span>
+                      <p class="event-name"></p>
+                      <div class="event-dress-block">
+                        <p class="event-dress-label" data-en="Dress code" data-hi="वेशभूषा">Dress code</p>
+                        <p class="event-dress"></p>
+                      </div>
+                      <div class="event-accent"><span></span><span></span><span></span></div>
+                    </div>
+                  </div>
+                </div>
+              </div><canvas class="scratch-canvas"></canvas>
+            </div>
+          </div>
+
+          <div class="puzzle-piece fade-in" style="transition-delay:0.08s;">
+            <div class="scratch-wrapper" data-index="1">
+              <div class="scratch-reveal"><span class="scratch-watermark" aria-hidden="true"></span>
+                <div class="event-flip-root">
+                  <div class="event-flip-track" tabindex="-1" role="button"
+                    data-aria-front-en="Tap the card to flip — dress code is on the other side"
+                    data-aria-front-hi="कार्ड टैप कर पलटाएँ — वेशभूषा दूसरी ओर है"
+                    data-aria-back-en="Tap the card to flip — date and time are on the other side"
+                    data-aria-back-hi="कार्ड टैप कर पलटाएँ — दिनांक व समय दूसरी ओर हैं">
+                    <div class="event-flip-face event-flip-front">
+                      <span class="event-icon event-icon-haldi" aria-hidden="true"><img src="icons/haldi.gif" alt=""
+                        width="42" height="42" decoding="async" fetchpriority="low"></span>
+                      <p class="event-name"></p>
+                      <p class="event-date"></p>
+                      <div class="event-accent"><span></span><span></span><span></span></div>
+                    </div>
+                    <div class="event-flip-face event-flip-back">
+                      <span class="event-icon event-icon-haldi" aria-hidden="true"><img src="icons/haldi.gif" alt=""
+                        width="42" height="42" decoding="async" fetchpriority="low"></span>
+                      <p class="event-name"></p>
+                      <div class="event-dress-block">
+                        <p class="event-dress-label" data-en="Dress code" data-hi="वेशभूषा">Dress code</p>
+                        <p class="event-dress"></p>
+                      </div>
+                      <div class="event-accent"><span></span><span></span><span></span></div>
+                    </div>
+                  </div>
+                </div>
+              </div><canvas class="scratch-canvas"></canvas>
+            </div>
+          </div>
+
+          <div class="puzzle-piece fade-in" style="transition-delay:0.11s;">
+            <div class="scratch-wrapper" data-index="2">
+              <div class="scratch-reveal"><span class="scratch-watermark" aria-hidden="true"></span>
+                <div class="event-flip-root">
+                  <div class="event-flip-track" tabindex="-1" role="button"
+                    data-aria-front-en="Tap the card to flip — dress code is on the other side"
+                    data-aria-front-hi="कार्ड टैप कर पलटाएँ — वेशभूषा दूसरी ओर है"
+                    data-aria-back-en="Tap the card to flip — date and time are on the other side"
+                    data-aria-back-hi="कार्ड टैप कर पलटाएँ — दिनांक व समय दूसरी ओर हैं">
+                    <div class="event-flip-face event-flip-front">
+                      <span class="event-icon event-icon-pool" aria-hidden="true"><img src="icons/pool_party.gif" alt=""
+                        width="42" height="42" decoding="async" fetchpriority="low"></span>
+                      <p class="event-name"></p>
+                      <p class="event-date"></p>
+                      <div class="event-accent"><span></span><span></span><span></span></div>
+                    </div>
+                    <div class="event-flip-face event-flip-back">
+                      <span class="event-icon event-icon-pool" aria-hidden="true"><img src="icons/pool_party.gif" alt=""
+                        width="42" height="42" decoding="async" fetchpriority="low"></span>
+                      <p class="event-name"></p>
+                      <div class="event-dress-block">
+                        <p class="event-dress-label" data-en="Dress code" data-hi="वेशभूषा">Dress code</p>
+                        <p class="event-dress"></p>
+                      </div>
+                      <div class="event-accent"><span></span><span></span><span></span></div>
+                    </div>
+                  </div>
+                </div>
+              </div><canvas class="scratch-canvas"></canvas>
+            </div>
+          </div>
+
+          <div class="puzzle-piece fade-in" style="transition-delay:0.14s;">
+            <div class="scratch-wrapper" data-index="3">
+              <div class="scratch-reveal"><span class="scratch-watermark" aria-hidden="true"></span>
+                <div class="event-flip-root">
+                  <div class="event-flip-track" tabindex="-1" role="button"
+                    data-aria-front-en="Tap the card to flip — dress code is on the other side"
+                    data-aria-front-hi="कार्ड टैप कर पलटाएँ — वेशभूषा दूसरी ओर है"
+                    data-aria-back-en="Tap the card to flip — date and time are on the other side"
+                    data-aria-back-hi="कार्ड टैप कर पलटाएँ — दिनांक व समय दूसरी ओर हैं">
+                    <div class="event-flip-face event-flip-front">
+                      <span class="event-icon event-icon-sangeet" aria-hidden="true"><img src="icons/sangeet.gif" alt=""
+                        width="42" height="42" decoding="async" fetchpriority="low"></span>
+                      <p class="event-name"></p>
+                      <p class="event-date"></p>
+                      <div class="event-accent"><span></span><span></span><span></span></div>
+                    </div>
+                    <div class="event-flip-face event-flip-back">
+                      <span class="event-icon event-icon-sangeet" aria-hidden="true"><img src="icons/sangeet.gif" alt=""
+                        width="42" height="42" decoding="async" fetchpriority="low"></span>
+                      <p class="event-name"></p>
+                      <div class="event-dress-block">
+                        <p class="event-dress-label" data-en="Dress code" data-hi="वेशभूषा">Dress code</p>
+                        <p class="event-dress"></p>
+                      </div>
+                      <div class="event-accent"><span></span><span></span><span></span></div>
+                    </div>
+                  </div>
+                </div>
+              </div><canvas class="scratch-canvas"></canvas>
+            </div>
+          </div>
+
+          <div class="puzzle-piece fade-in" style="transition-delay:0.17s;">
+            <div class="scratch-wrapper" data-index="4">
+              <div class="scratch-reveal"><span class="scratch-watermark" aria-hidden="true"></span>
+                <div class="event-flip-root">
+                  <div class="event-flip-track" tabindex="-1" role="button"
+                    data-aria-front-en="Tap the card to flip — dress code is on the other side"
+                    data-aria-front-hi="कार्ड टैप कर पलटाएँ — वेशभूषा दूसरी ओर है"
+                    data-aria-back-en="Tap the card to flip — date and time are on the other side"
+                    data-aria-back-hi="कार्ड टैप कर पलटाएँ — दिनांक व समय दूसरी ओर हैं">
+                    <div class="event-flip-face event-flip-front">
+                      <span class="event-icon event-icon-pitti" aria-hidden="true"><img src="icons/pitthi.gif" alt=""
+                        width="42" height="42" decoding="async" fetchpriority="low"></span>
+                      <p class="event-name"></p>
+                      <p class="event-date"></p>
+                      <div class="event-accent"><span></span><span></span><span></span></div>
+                    </div>
+                    <div class="event-flip-face event-flip-back">
+                      <span class="event-icon event-icon-pitti" aria-hidden="true"><img src="icons/pitthi.gif" alt=""
+                        width="42" height="42" decoding="async" fetchpriority="low"></span>
+                      <p class="event-name"></p>
+                      <div class="event-dress-block">
+                        <p class="event-dress-label" data-en="Dress code" data-hi="वेशभूषा">Dress code</p>
+                        <p class="event-dress"></p>
+                      </div>
+                      <div class="event-accent"><span></span><span></span><span></span></div>
+                    </div>
+                  </div>
+                </div>
+              </div><canvas class="scratch-canvas"></canvas>
+            </div>
+          </div>
+
+          <div class="puzzle-piece fade-in" style="transition-delay:0.20s;">
+            <div class="scratch-wrapper" data-index="5">
+              <div class="scratch-reveal"><span class="scratch-watermark" aria-hidden="true"></span>
+                <div class="event-flip-root">
+                  <div class="event-flip-track" tabindex="-1" role="button"
+                    data-aria-front-en="Tap the card to flip — dress code is on the other side"
+                    data-aria-front-hi="कार्ड टैप कर पलटाएँ — वेशभूषा दूसरी ओर है"
+                    data-aria-back-en="Tap the card to flip — date and time are on the other side"
+                    data-aria-back-hi="कार्ड टैप कर पलटाएँ — दिनांक व समय दूसरी ओर हैं">
+                    <div class="event-flip-face event-flip-front">
+                      <span class="event-icon event-icon-reception" aria-hidden="true"><img src="icons/reception.gif"
+                        alt="" width="42" height="42" decoding="async" fetchpriority="low"></span>
+                      <p class="event-name"></p>
+                      <p class="event-date"></p>
+                      <div class="event-accent"><span></span><span></span><span></span></div>
+                    </div>
+                    <div class="event-flip-face event-flip-back">
+                      <span class="event-icon event-icon-reception" aria-hidden="true"><img src="icons/reception.gif"
+                        alt="" width="42" height="42" decoding="async" fetchpriority="low"></span>
+                      <p class="event-name"></p>
+                      <div class="event-dress-block">
+                        <p class="event-dress-label" data-en="Dress code" data-hi="वेशभूषा">Dress code</p>
+                        <p class="event-dress"></p>
+                      </div>
+                      <div class="event-accent"><span></span><span></span><span></span></div>
+                    </div>
+                  </div>
+                </div>
+              </div><canvas class="scratch-canvas"></canvas>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ VENUE ══════════ -->
+  <section id="venue">
+    <div class="section-inner">
+      <div class="section-heading fade-in">
+        <span class="section-tag" data-en="Vivah Sthal" data-hi="विवाह स्थल">Vivah Sthal</span>
+        <h2 class="section-title" data-en="Where the Magic Unfolds" data-hi="जहाँ हर पल अनोखा हो">Where the Magic
+          Unfolds</h2>
+        <div class="rangoli-div">
+          <div class="r-dot"></div>
+          <div class="r-line"></div>
+          <div class="r-diam"></div>
+          <div class="r-line" style="background:linear-gradient(to left,var(--gold),var(--saffron))"></div>
+          <div class="r-dot"></div>
+        </div>
+      </div>
+
+      <div class="venue-rajput-frame fade-in" style="transition-delay:0.1s;">
+        <!-- Rajput merlon toran + five shikhara silhouettes -->
+        <svg
+          style="position:absolute;top:-30px;left:50%;transform:translateX(-50%);width:min(560px,104%);pointer-events:none;z-index:2;"
+          viewBox="0 0 560 56">
+          <path d="M0,56 L0,34 L560,34 L560,56Z" fill="rgba(155,28,46,0.1)" stroke="rgba(201,146,42,0.45)"
+            stroke-width="1.1" />
+          <path
+            d="M0,34 L0,22 L16,22 L16,12 L32,12 L32,22 L48,22 L48,8 L64,8 L64,22 L80,22 L80,12 L96,12 L96,22 L112,22 L112,8 L128,8 L128,22 L144,22 L144,12 L160,12 L160,22 L176,22 L176,8 L192,8 L192,22 L208,22 L208,12 L224,12 L224,22 L240,22 L240,8 L256,8 L256,22 L272,22 L272,12 L288,12 L288,22 L304,22 L304,8 L320,8 L320,22 L336,22 L336,12 L352,12 L352,22 L368,22 L368,8 L384,8 L384,22 L400,22 L400,12 L416,12 L416,22 L432,22 L432,8 L448,8 L448,22 L464,22 L464,12 L480,12 L480,22 L496,22 L496,8 L512,8 L512,22 L528,22 L528,12 L544,12 L544,22 L560,22 L560,34 L0,34Z"
+            fill="rgba(155,28,46,0.08)" stroke="rgba(201,146,42,0.32)" stroke-width="0.75" />
+          <path d="M88,22 L112,2 L136,22Z" fill="none" stroke="rgba(201,146,42,0.4)" stroke-width="0.9"
+            stroke-linejoin="round" />
+          <path d="M168,22 L200,0 L232,22Z" fill="rgba(155,28,46,0.1)" stroke="rgba(201,146,42,0.42)" stroke-width="1"
+            stroke-linejoin="round" />
+          <path d="M248,22 L280,0 L312,22Z" fill="rgba(155,28,46,0.12)" stroke="rgba(201,146,42,0.45)" stroke-width="1"
+            stroke-linejoin="round" />
+          <path d="M328,22 L360,0 L392,22Z" fill="rgba(155,28,46,0.1)" stroke="rgba(201,146,42,0.42)" stroke-width="1"
+            stroke-linejoin="round" />
+          <path d="M424,22 L448,2 L472,22Z" fill="none" stroke="rgba(201,146,42,0.4)" stroke-width="0.9"
+            stroke-linejoin="round" />
+          <g stroke="rgba(232,192,104,0.55)" stroke-width="0.85" fill="none">
+            <line x1="70" y1="26" x2="70" y2="38" />
+            <line x1="150" y1="22" x2="150" y2="36" />
+            <line x1="280" y1="20" x2="280" y2="36" />
+            <line x1="410" y1="22" x2="410" y2="36" />
+            <line x1="490" y1="26" x2="490" y2="38" />
+          </g>
+          <circle cx="70" cy="40" r="4.5" fill="rgba(232,99,26,0.55)" />
+          <circle cx="150" cy="38" r="4.5" fill="rgba(240,165,0,0.55)" />
+          <circle cx="280" cy="38" r="5.5" fill="rgba(232,192,104,0.6)" />
+          <circle cx="410" cy="38" r="4.5" fill="rgba(240,165,0,0.55)" />
+          <circle cx="490" cy="40" r="4.5" fill="rgba(232,99,26,0.55)" />
+        </svg>
+
+        <div class="venue-card">
+          <!-- Mandala watermark (saffron #d45500 — hero Gaṇeśa line art) -->
+          <svg
+            style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:260px;opacity:0.045;pointer-events:none;"
+            viewBox="0 0 200 200">
+            <circle cx="100" cy="100" r="90" fill="none" stroke="#d45500" stroke-width="1" />
+            <circle cx="100" cy="100" r="68" fill="none" stroke="#d45500" stroke-width="1" />
+            <circle cx="100" cy="100" r="46" fill="none" stroke="#d45500" stroke-width="1" />
+            <circle cx="100" cy="100" r="26" fill="none" stroke="#d45500" stroke-width="1" />
+            <g stroke="#d45500" stroke-width="0.8">
+              <line x1="100" y1="10" x2="100" y2="190" />
+              <line x1="10" y1="100" x2="190" y2="100" />
+              <line x1="27" y1="27" x2="173" y2="173" />
+              <line x1="173" y1="27" x2="27" y2="173" />
+              <line x1="100" y1="10" x2="100" y2="190" transform="rotate(22.5 100 100)" />
+              <line x1="100" y1="10" x2="100" y2="190" transform="rotate(45 100 100)" />
+              <line x1="100" y1="10" x2="100" y2="190" transform="rotate(67.5 100 100)" />
+            </g>
+            <g fill="none" stroke="#d45500" stroke-width="0.7">
+              <ellipse cx="100" cy="54" rx="10" ry="16" transform="rotate(0   100 100)" />
+              <ellipse cx="100" cy="54" rx="10" ry="16" transform="rotate(45  100 100)" />
+              <ellipse cx="100" cy="54" rx="10" ry="16" transform="rotate(90  100 100)" />
+              <ellipse cx="100" cy="54" rx="10" ry="16" transform="rotate(135 100 100)" />
+              <ellipse cx="100" cy="54" rx="10" ry="16" transform="rotate(180 100 100)" />
+              <ellipse cx="100" cy="54" rx="10" ry="16" transform="rotate(225 100 100)" />
+              <ellipse cx="100" cy="54" rx="10" ry="16" transform="rotate(270 100 100)" />
+              <ellipse cx="100" cy="54" rx="10" ry="16" transform="rotate(315 100 100)" />
+            </g>
+          </svg>
+
+          <div class="venue-forest-wrap" aria-hidden="true">
+            <img class="venue-forest-img" src="images/forest.jpg" alt="" width="1600" height="400" loading="lazy"
+              decoding="async" fetchpriority="low">
+          </div>
+
+          <p class="venue-sub" data-en="Among ancient woodlands &amp; rolling hills · Batabari · West Bengal"
+            data-hi="प्राचीन वनों व लहराती पहाड़ियों के बीच · बताबारी · पश्चिम बंगाल">Among ancient woodlands &amp; rolling hills · Batabari · West Bengal
+          </p>
+          <h3 class="venue-name" data-en="Selva Resort &amp; Spa" data-hi="सेल्वा रिज़ॉर्ट व स्पा">Selva Resort &amp; Spa</h3>
+          <p class="venue-address">
+            <a class="venue-address-link" href="https://maps.app.goo.gl/VBocZrUkFhu3ghax5" target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Open Selva Resort &amp; Spa in Google Maps — Batabari, West Bengal">
+              <span class="venue-address-text" data-en="Batabari, West Bengal"
+                data-hi="बताबारी, पश्चिम बंगाल">Batabari, West Bengal</span>
+              <svg class="venue-map-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"
+                xmlns="http://www.w3.org/2000/svg">
+                <path fill="currentColor"
+                  d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5S10.62 6.5 12 6.5s2.5 1.12 2.5 2.5S13.38 11.5 12 11.5z" />
+              </svg>
+            </a>
+          </p>
+          <p class="venue-description"
+            data-en="Set amidst the whispering forests and woodland glades,<br>where dappled light and birdsong drift through the trees<br>and the old growth stands like a quiet, timeless blessing —<br>a divine backdrop for the most sacred of unions."
+            data-hi="फुसफुसाते वनों और वनप्रांतों की छाया में बसा,<br>जहाँ पेड़ों के बीच छलछलाती रोशनी और पक्षियों की चहचहाहट घुलती है<br>और पुराना वन सदियों पुराना आशीर्वाद-सा चुपचाप खड़ा है —<br>इस पवित्र मिलन के लिए एक दिव्य पृष्ठभूमि।">
+            Set amidst the whispering forests and woodland glades,<br>
+            where dappled light and birdsong drift through the trees<br>
+            and the old growth stands like a quiet, timeless blessing —<br>
+            a divine backdrop for the most sacred of unions.
+          </p>
+          <div class="venue-facts">
+            <div class="venue-fact"><span class="venue-fact-val">7</span><span class="venue-fact-label"
+                data-en="Rituals" data-hi="रस्में">Rituals</span></div>
+            <div class="venue-fact"><span class="venue-fact-val">2</span><span class="venue-fact-label"
+                data-en="Families" data-hi="परिवार">Families</span></div>
+            <div class="venue-fact"><span class="venue-fact-val">∞</span><span class="venue-fact-label"
+                data-en="Love" data-hi="प्रेम">Love</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ CLOSING ══════════ -->
+  <section id="closing">
+    <div class="cd-carousel cd-carousel--bg" id="countdown-carousel" role="region" aria-roledescription="carousel"
+      aria-label="Celebration photos" hidden>
+      <div class="cd-carousel-viewport" id="countdown-carousel-viewport"></div>
+    </div>
+    <!-- Mandala bg (saffron #d45500 — hero Gaṇeśa line art) -->
+    <svg class="closing-mandala"
+      style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:min(580px,90%);opacity:0.065;pointer-events:none;"
+      viewBox="0 0 300 300">
+      <circle cx="150" cy="150" r="140" fill="none" stroke="#d45500" stroke-width="1" />
+      <circle cx="150" cy="150" r="108" fill="none" stroke="#d45500" stroke-width="1" />
+      <circle cx="150" cy="150" r="78" fill="none" stroke="#d45500" stroke-width="1" />
+      <circle cx="150" cy="150" r="50" fill="none" stroke="#d45500" stroke-width="1" />
+      <circle cx="150" cy="150" r="24" fill="none" stroke="#d45500" stroke-width="1" />
+      <g stroke="#d45500" stroke-width="0.6">
+        <line x1="150" y1="10" x2="150" y2="290" />
+        <line x1="10" y1="150" x2="290" y2="150" />
+        <line x1="51" y1="51" x2="249" y2="249" />
+        <line x1="249" y1="51" x2="51" y2="249" />
+        <line x1="150" y1="10" x2="150" y2="290" transform="rotate(22.5 150 150)" />
+        <line x1="150" y1="10" x2="150" y2="290" transform="rotate(45  150 150)" />
+        <line x1="150" y1="10" x2="150" y2="290" transform="rotate(67.5 150 150)" />
+      </g>
+      <g fill="none" stroke="#d45500" stroke-width="0.7">
+        <ellipse cx="150" cy="60" rx="11" ry="18" transform="rotate(0   150 150)" />
+        <ellipse cx="150" cy="60" rx="11" ry="18" transform="rotate(45  150 150)" />
+        <ellipse cx="150" cy="60" rx="11" ry="18" transform="rotate(90  150 150)" />
+        <ellipse cx="150" cy="60" rx="11" ry="18" transform="rotate(135 150 150)" />
+        <ellipse cx="150" cy="60" rx="11" ry="18" transform="rotate(180 150 150)" />
+        <ellipse cx="150" cy="60" rx="11" ry="18" transform="rotate(225 150 150)" />
+        <ellipse cx="150" cy="60" rx="11" ry="18" transform="rotate(270 150 150)" />
+        <ellipse cx="150" cy="60" rx="11" ry="18" transform="rotate(315 150 150)" />
+      </g>
+    </svg>
+
+    <div class="section-inner" style="position:relative;z-index:3;">
+      <div class="section-heading fade-in">
+        <span class="section-tag" style="color:var(--blush);" data-en="Shubh Aashirvad" data-hi="शुभ आशीर्वाद">Shubh
+          Aashirvad</span>
+        <h2 class="section-title" style="color:var(--gold-lt);" data-en="We Can't Wait to See You"
+          data-hi="आपसे मिलने का इंतज़ार रहेगा">We Can't Wait to See You</h2>
+        <div class="rangoli-div">
+          <div class="r-dot" style="background:var(--gold-lt)"></div>
+          <div class="r-line" style="background:linear-gradient(to right,var(--gold-lt),var(--blush))"></div>
+          <div class="r-diam" style="background:var(--blush)"></div>
+          <div class="r-line" style="background:linear-gradient(to left,var(--gold-lt),var(--blush))"></div>
+          <div class="r-dot" style="background:var(--gold-lt)"></div>
+        </div>
+      </div>
+
+      <p class="closing-quote fade-in" style="transition-delay:0.1s;"
+        data-en='"Two hearts, one soul —<br>as the sacred fire witnesses our vows,<br>come be our blessing."'
+        data-hi='"दो हृदय, एक आत्मा —<br>जब पवित्र अग्नि हमारे संकल्पों की साक्षी बने,<br>आइए, हमारा आशीर्वाद बनें।"'>
+        "Two hearts, one soul —<br>
+        as the sacred fire witnesses our vows,<br>
+        come be our blessing."
+      </p>
+
+      <p class="closing-sub fade-in" style="transition-delay:0.2s;" data-en="5, 6 & 7 May 2026 · Batabari · #UJwallaLove"
+        data-hi="५, ६ व ७ मई २०२६ · बताबारी · #UJwallaLove">5, 6 & 7 May 2026 · Batabari · #UJwallaLove</p>
+
+      <div class="closing-names fade-in" style="transition-delay:0.3s;" data-en="Jayant &amp; Ujjwala"
+        data-hi="जयन्त और उज्जवला">Jayant &amp; Ujjwala</div>
+
+      <div class="fade-in" style="transition-delay:0.4s;">
+        <a href="#events" class="cta-btn" data-en="Join Us in Celebration" data-hi="उत्सव में सहभागी बनें">Join Us in
+          Celebration</a>
+      </div>
+
+      <!-- Rangoli wave border -->
+      <svg class="closing-wave-divider" viewBox="0 0 500 44">
+        <path d="M0,22Q125,4 250,22Q375,40 500,22" stroke="rgba(201,146,42,0.7)" fill="none" stroke-width="1.2" />
+        <path d="M0,22Q125,40 250,22Q375,4 500,22" stroke="rgba(232,99,26,0.4)" fill="none" stroke-width="0.8" />
+        <g fill="rgba(232,192,104,0.75)">
+          <rect x="47" y="9" width="5" height="5" transform="rotate(45 50 12)" />
+          <rect x="97" y="5" width="5" height="5" transform="rotate(45 100 8)" />
+          <rect x="147" y="4" width="5" height="5" transform="rotate(45 150 6)" />
+          <rect x="197" y="6" width="5" height="5" transform="rotate(45 200 8)" />
+          <rect x="247" y="18" width="6" height="6" transform="rotate(45 250 22)" />
+          <rect x="297" y="30" width="5" height="5" transform="rotate(45 300 34)" />
+          <rect x="347" y="35" width="5" height="5" transform="rotate(45 350 38)" />
+          <rect x="397" y="32" width="5" height="5" transform="rotate(45 400 35)" />
+          <rect x="447" y="27" width="5" height="5" transform="rotate(45 450 30)" />
+        </g>
+        <!-- Lotus centre -->
+        <g fill="none" stroke="rgba(232,99,26,0.65)" stroke-width="0.9">
+          <ellipse cx="250" cy="15" rx="7" ry="4" transform="rotate(-20 250 15)" />
+          <ellipse cx="250" cy="15" rx="7" ry="4" transform="rotate(20 250 15)" />
+          <ellipse cx="250" cy="15" rx="7" ry="4" />
+        </g>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ══════════ COUNTDOWN ══════════ -->
+  <section id="countdown-section">
+    <svg class="cd-countdown-grid" viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice">
+      <defs>
+        <pattern id="cdgrid" width="20" height="20" patternUnits="userSpaceOnUse">
+          <path d="M20 0L0 0 0 20" fill="none" stroke="#C9922A" stroke-width="0.5" />
+        </pattern>
+      </defs>
+      <rect width="400" height="200" fill="url(#cdgrid)" />
+    </svg>
+    <div class="cd-countdown-fore">
+      <span class="cd-section-label cd-headline cd-headline--countdown" data-en="The Big Day Approaches"
+        data-hi="शुभ दिन आने वाला है">The Big Day Approaches</span>
+      <span class="cd-section-label cd-headline cd-headline--since" data-en="FROM THIS DAY FORWARD"
+        data-hi="इस दिन से आगे">FROM THIS DAY FORWARD</span>
+      <p class="cd-wedding-date" data-en="7th May 2026" data-hi="७ मई २०२६">7th May 2026</p>
+      <div class="hero-countdown" id="hero-countdown" aria-live="polite" aria-label="Countdown to wedding"
+        style="margin:0 auto;">
+        <div class="countdown-unit"><span class="countdown-num" id="cd-days">--</span><span class="countdown-label"
+            data-en="Days" data-hi="दिन">Days</span></div>
+        <div class="countdown-sep">✦</div>
+        <div class="countdown-unit"><span class="countdown-num" id="cd-hours">--</span><span class="countdown-label"
+            data-en="Hours" data-hi="घंटे">Hours</span></div>
+        <div class="countdown-sep">✦</div>
+        <div class="countdown-unit"><span class="countdown-num" id="cd-mins">--</span><span class="countdown-label"
+            data-en="Minutes" data-hi="मिनट">Minutes</span></div>
+        <div class="countdown-sep">✦</div>
+        <div class="countdown-unit"><span class="countdown-num" id="cd-secs">--</span><span class="countdown-label"
+            data-en="Seconds" data-hi="सेकंड">Seconds</span></div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p data-en="❧ #UJwallaLove ❧" data-hi="❧ #UJwallaLove ❧">❧ #UJwallaLove ❧</p>
+    <p class="footer-instagram-wrap">
+      <a class="footer-instagram" href="https://www.instagram.com/ujwallalove?igsh=ZG0wNjBzbXRxNDIz" target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Instagram: @ujwallalove"><svg class="footer-instagram-logo" viewBox="0 0 24 24"
+          xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path fill="currentColor"
+            d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+        </svg><span data-en="@ujwallalove" data-hi="@ujwallalove">@ujwallalove</span></a>
+    </p>
+  </footer>
+
+  <script>
+    // ── Optional ?type=uj (case-insensitive) → Ujjwala & Jayant; any other type or omit → Jayant & Ujjwala ──
+    (function applyCoupleNameOrderFromQuery() {
+      var ujFirst = false;
+      try {
+        var t = new URLSearchParams(window.location.search).get('type');
+        ujFirst = t != null && String(t).trim().toLowerCase() === 'uj';
+      } catch (e) { ujFirst = false; }
+      window.NAME_ORDER_UJ_FIRST = ujFirst;
+      if (ujFirst) document.documentElement.setAttribute('data-name-order', 'uj');
+      else document.documentElement.removeAttribute('data-name-order');
+      if (!ujFirst) return;
+      function toUjFirst(s) {
+        if (!s || typeof s !== 'string') return s;
+        return s
+          .replace(/Jayant & Ujjwala/g, 'Ujjwala & Jayant')
+          .replace(/Jayant and Ujjwala/g, 'Ujjwala and Jayant')
+          .replace(/जयन्त और उज्जवला/g, 'उज्जवला और जयन्त');
+      }
+      document.querySelectorAll('[data-en]').forEach(function (el) {
+        var v = el.getAttribute('data-en');
+        if (v) el.setAttribute('data-en', toUjFirst(v));
+      });
+      document.querySelectorAll('[data-hi]').forEach(function (el) {
+        var v = el.getAttribute('data-hi');
+        if (v) el.setAttribute('data-hi', toUjFirst(v));
+      });
+      document.title = 'Ujjwala & Jayant — Wedding Invitation';
+      var desc = document.querySelector('meta[name="description"]');
+      if (desc) desc.setAttribute('content', 'Join Ujjwala and Jayant for wedding celebrations, 5, 6 & 7 May 2026 in Batabari, West Bengal. Shubh Vivah — all are welcome.');
+      var ogTitle = document.querySelector('meta[property="og:title"]');
+      if (ogTitle) ogTitle.setAttribute('content', 'Ujjwala & Jayant — Wedding Invitation');
+      var twTitle = document.querySelector('meta[name="twitter:title"]');
+      if (twTitle) twTitle.setAttribute('content', 'Ujjwala & Jayant — Wedding Invitation');
+      document.querySelectorAll('[data-en]').forEach(function (el) {
+        var t = el.getAttribute('data-en');
+        if (t && !document.body.classList.contains('hindi-mode')) el.innerHTML = t;
+      });
+    })();
+
+    // ── FLOATING MARIGOLD PETALS ──
+    (function () {
+      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const container = document.getElementById('petalContainer');
+      if (!container || reduceMotion) return;
+      const colors = ['#E8631A', '#F0A500', '#9B1C2E', '#D4526A', '#E8C068', '#C9922A', '#7A1530'];
+      const shapes = [
+        c => `<svg viewBox="0 0 24 42" xmlns="http://www.w3.org/2000/svg"><path d="M12,2Q18,13 14,29Q12,38 12,40Q12,38 10,29Q6,13 12,2Z" fill="${c}" opacity="0.85"/></svg>`,
+        c => `<svg viewBox="0 0 30 30" xmlns="http://www.w3.org/2000/svg"><path d="M15,3Q22,10 20,18Q18,25 15,27Q12,25 10,18Q8,10 15,3Z" fill="${c}" opacity="0.8"/></svg>`,
+        c => `<svg viewBox="0 0 22 22" xmlns="http://www.w3.org/2000/svg"><circle cx="11" cy="11" r="9" fill="${c}" opacity="0.7"/></svg>`,
+        c => `<svg viewBox="0 0 28 36" xmlns="http://www.w3.org/2000/svg"><path d="M14,2Q22,10 20,20Q18,30 14,34Q10,30 8,20Q6,10 14,2Z" fill="${c}" opacity="0.78"/></svg>`,
+      ];
+      for (let i = 0; i < 28; i++) {
+        const el = document.createElement('div');
+        el.classList.add('petal');
+        const c = colors[Math.floor(Math.random() * colors.length)];
+        const sh = shapes[Math.floor(Math.random() * shapes.length)];
+        const size = 10 + Math.random() * 16;
+        const left = Math.random() * 100;
+        const dur = 14 + Math.random() * 18;
+        const del = -(Math.random() * dur);
+        el.innerHTML = sh(c);
+        el.style.cssText = `left:${left}%;width:${size}px;height:${size}px;animation-duration:${dur}s;animation-delay:${del}s;`;
+        container.appendChild(el);
+      }
+    })();
+
+    // ── SCROLL FADE-IN ──
+    (function () {
+      const els = document.querySelectorAll('.fade-in');
+      const io = new IntersectionObserver(entries => { entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } }); }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+      els.forEach(el => io.observe(el));
+    })();
+
+    // ── HERO PARALLAX ──
+    (function () {
+      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (reduceMotion) return;
+      window.addEventListener('scroll', () => {
+        const y = window.scrollY;
+        const c = document.querySelector('#hero .hero-content');
+        const h = window.innerHeight;
+        if (c && y < h) {
+          c.style.transform = `translateY(${y * 0.22}px)`;
+          const raw = 1 - (y / (h * 0.7));
+          c.style.opacity = String(Math.max(0, Math.min(1, raw)));
+        }
+      }, { passive: true });
+    })();
+
+    // ── WEDDING FESTIVITIES: single source of truth (IST). Edit times/labels here only. ──
+    (function () {
+      /* Test pre-scratch: ?scratchTest=0 (data-index) — past start + matching on-card time. Omit param for production. */
+      let scratchTestIdx = null;
+      try {
+        const q = new URLSearchParams(window.location.search).get('scratchTest');
+        if (q !== null && q !== '') {
+          const n = parseInt(q, 10);
+          if (Number.isFinite(n)) scratchTestIdx = n;
+        }
+      } catch (e) { /* ignore */ }
+
+      window.WEDDING_EVENT_SCHEDULE = [
+        { index: 0, start: '2026-05-05T18:30:00+05:30', nameEn: 'pila chawal and Uj Merry mela', nameHi: 'पीला चावल और UJ Merry mela', timeEn: '5 May\nPila chawal at 6:30 PM\nUJ Merry Mela · 7:30 PM', timeHi: '५ मई\nपीला चावल, सायं ६:३० बजे\nयूजे मैरी मेला · सायं ७:३०', dressEn: 'Go colourful with vibrant prints', dressHi: 'चमकीले प्रिंट्स के साथ रंगीन पहनावा' },
+        { index: 1, start: '2026-05-06T08:30:00+05:30', nameEn: 'Haldi', nameHi: 'हल्दी', timeEn: '6 May · from 8:30 AM\nHaldi with breakfast', timeHi: '६ मई · प्रातः ८:३० से\nनाश्ते के साथ हल्दी', dressEn: 'Females: Sarees / skirt & blouse\nMales: Mundu (lungi) / shirt', dressHi: 'महिलाएँ: साड़ी / स्कर्ट व ब्लाउज\nपुरुष: मुंडू (लुंगी) / शर्ट' },
+        { index: 2, start: '2026-05-06T11:30:00+05:30', nameEn: 'Pool Party', nameHi: 'पूल पार्टी', timeEn: '6 May · from 11:30 AM\nPool party with lunch', timeHi: '६ मई · दोपहर ११:३० से\nदोपहर के भोजन के साथ पूल पार्टी', dressEn: 'Go easy breezy', dressHi: 'हल्का-फुल्का, आरामदायक पहनावा' },
+        { index: 3, start: '2026-05-06T18:30:00+05:30', nameEn: 'Sangeet', nameHi: 'संगीत', timeEn: '6 May · from 6:30 PM\nRing ceremony, Sangeet & dinner', timeHi: '६ मई · सायं ६:३० से\nअंगूठी समारोह, संगीत व रात्रि भोजन', dressEn: 'Indo-western', dressHi: 'इंडो-वेस्टर्न' },
+        { index: 4, start: '2026-05-07T10:00:00+05:30', nameEn: 'Mayra', nameHi: 'मायरा', timeEn: '7 May · from 10:00 AM\nFollowed by lunch', timeHi: '७ मई · प्रातः १०:०० से\nतत्पश्चात दोपहर भोजन', dressEn: 'Traditional', dressHi: 'पारंपरिक भारतीय' },
+        { index: 5, start: '2026-05-07T16:00:00+05:30', nameEn: 'Wedding', nameHi: 'विवाह', timeEn: '7 May\n4:00 PM · Nikashi\n6:00 PM · Varmala\n6:30 PM · Phera\n8:00 PM onwards · Reception with dinner', timeHi: '७ मई\nसायं ४:०० · निकासी\nसायं ६:०० · वरमाला\nसायं ६:३० · फेरे\nरात्रि ८:०० से · स्वागत व रात्रि भोजन', dressEn: 'Royal Indian', dressHi: 'शाही भारतीय शाम की पोशाक' },
+      ];
+      if (scratchTestIdx !== null) {
+        window.WEDDING_EVENT_SCHEDULE.forEach(function (ev) {
+          if (ev.index === scratchTestIdx) {
+            ev.start = '2000-01-01T12:00:00+05:30';
+            ev.timeEn = '1 Jan 2000 · 12:00 PM';
+            ev.timeHi = '१ जनवरी २००० · दोपहर १२:००';
+          }
+        });
+      }
+      /* Hero countdown / fireworks: wedding day midnight IST; ?time=now → current time + 10s (demo) */
+      window.WEDDING_TARGET_TIME = '2026-05-07T00:00:00+05:30';
+      try {
+        const tq = new URLSearchParams(window.location.search).get('time');
+        if (tq != null && String(tq).trim().toLowerCase() === 'now') {
+          window.WEDDING_TARGET_TIME = new Date(Date.now() + 10000).toISOString();
+        }
+      } catch (e) { /* keep default */ }
+      window.applyWeddingEventScheduleToDom = function () {
+        const sched = window.WEDDING_EVENT_SCHEDULE;
+        if (!sched || !sched.length) return;
+        const lang = window._scratchLang === 'hi' ? 'hi' : 'en';
+        sched.forEach(function (ev) {
+          const w = document.querySelector('.scratch-wrapper[data-index="' + ev.index + '"]');
+          if (!w) return;
+          w.setAttribute('data-event-start', ev.start);
+          const dateEl = w.querySelector('.event-date');
+          const dressEl = w.querySelector('.event-dress');
+          w.querySelectorAll('.event-name').forEach(function (nameEl) {
+            nameEl.setAttribute('data-en', ev.nameEn);
+            nameEl.setAttribute('data-hi', ev.nameHi);
+            nameEl.textContent = lang === 'hi' ? ev.nameHi : ev.nameEn;
+          });
+          if (dateEl) {
+            dateEl.setAttribute('data-en', ev.timeEn);
+            dateEl.setAttribute('data-hi', ev.timeHi);
+            dateEl.textContent = lang === 'hi' ? ev.timeHi : ev.timeEn;
+          }
+          if (dressEl && ev.dressEn != null && ev.dressHi != null) {
+            dressEl.setAttribute('data-en', ev.dressEn);
+            dressEl.setAttribute('data-hi', ev.dressHi);
+            dressEl.textContent = lang === 'hi' ? ev.dressHi : ev.dressEn;
+          }
+        });
+      };
+    })();
+
+    // ── SCRATCH CARD ENGINE ──
+    (function () {
+      const palettes = [
+        ['#7A1530', '#C9922A', '#4A0E1A'],
+        ['#1A5C52', '#C9922A', '#0D3830'],
+        ['#4A0E1A', '#E8631A', '#2B0810'],
+        ['#1A3A7A', '#C9922A', '#0D2050'],
+        ['#5C1A7A', '#E8C068', '#38105A'],
+        ['#1A7A2E', '#F0A500', '#0D4A1A'],
+        ['#7A4A0D', '#E8C068', '#4A2A05'],
+      ];
+      const confettiColors = ['#E8631A', '#F0A500', '#9B1C2E', '#E8C068', '#2AA898', '#D4526A', '#FFF8E8'];
+
+      function spawnConfetti(wrapper) {
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        const n = 52;
+        for (let i = 0; i < n; i++) {
+          const p = document.createElement('div');
+          p.classList.add('confetti-piece');
+          p.style.cssText = `left:${8 + Math.random() * 84}%;top:${8 + Math.random() * 52}%;background:${confettiColors[Math.floor(Math.random() * confettiColors.length)]};transform:rotate(${Math.random() * 360}deg);animation-delay:${Math.random() * 0.35}s;border-radius:${Math.random() > 0.45 ? '50%' : '2px'};width:${6 + Math.random() * 6}px;height:${5 + Math.random() * 6}px;`;
+          wrapper.appendChild(p);
+          setTimeout(() => p.remove(), 1800);
+        }
+      }
+
+      function drawCover(ctx, canvas, idx) {
+        const w = canvas.width, h = canvas.height;
+        const pal = palettes[idx % palettes.length];
+        ctx.globalCompositeOperation = 'source-over';
+        ctx.globalAlpha = 1;
+        ctx.fillStyle = pal[2];
+        ctx.fillRect(0, 0, w, h);
+        const g = ctx.createLinearGradient(0, 0, w, h);
+        g.addColorStop(0, pal[0]); g.addColorStop(0.5, pal[1]); g.addColorStop(1, pal[2]);
+        ctx.fillStyle = g; ctx.fillRect(0, 0, w, h);
+        // Diagonal weave
+        ctx.save(); ctx.globalCompositeOperation = 'source-over'; ctx.globalAlpha = 0.12; ctx.strokeStyle = '#fff'; ctx.lineWidth = 8;
+        for (let x = -h; x < w + h; x += 18) { ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x + h, h); ctx.stroke(); }
+        ctx.restore();
+        // Border
+        ctx.save(); ctx.globalCompositeOperation = 'source-over'; ctx.globalAlpha = 0.55; ctx.strokeStyle = '#E8C068'; ctx.lineWidth = 1.5; ctx.strokeRect(5, 5, w - 10, h - 10); ctx.globalAlpha = 0.28; ctx.strokeRect(10, 10, w - 20, h - 20); ctx.restore();
+        // Corner diamonds
+        ctx.save(); ctx.globalCompositeOperation = 'source-over'; ctx.globalAlpha = 1; ctx.fillStyle = '#E8C068';
+        [[7, 7], [w - 7, 7], [7, h - 7], [w - 7, h - 7]].forEach(([cx, cy]) => { ctx.save(); ctx.translate(cx, cy); ctx.rotate(Math.PI / 4); ctx.globalAlpha = 0.5; ctx.fillRect(-4, -4, 8, 8); ctx.restore(); });
+        ctx.restore();
+        ctx.save(); ctx.globalCompositeOperation = 'source-over'; ctx.globalAlpha = 0.85; ctx.fillStyle = '#F5E6D0'; ctx.font = `${Math.min(w * 0.055, 9)}px Cinzel,serif`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('#UJwallaLove', w / 2, h / 2);
+        ctx.restore();
+      }
+
+      window._redrawCover = drawCover;
+
+      function enableScratchCardFlip(wrapper) {
+        const root = wrapper.querySelector('.event-flip-root');
+        const track = wrapper.querySelector('.event-flip-track');
+        if (!root || !track || wrapper._flipBound) return;
+        wrapper._flipBound = true;
+        track.tabIndex = 0;
+        function syncFlipAria() {
+          const hi = window._scratchLang === 'hi';
+          const flipped = root.classList.contains('is-flipped');
+          const front = hi ? track.getAttribute('data-aria-front-hi') : track.getAttribute('data-aria-front-en');
+          const back = hi ? track.getAttribute('data-aria-back-hi') : track.getAttribute('data-aria-back-en');
+          track.setAttribute('aria-label', flipped ? (back || '') : (front || ''));
+          track.setAttribute('aria-expanded', flipped ? 'true' : 'false');
+        }
+        wrapper._syncFlipAria = syncFlipAria;
+        function toggleFlip(ev) {
+          if (ev) ev.preventDefault();
+          root.classList.toggle('is-flipped');
+          syncFlipAria();
+        }
+        track.addEventListener('click', toggleFlip);
+        track.addEventListener('keydown', function (ev) {
+          if (ev.key === 'Enter' || ev.key === ' ') {
+            ev.preventDefault();
+            toggleFlip();
+          }
+        });
+        syncFlipAria();
+      }
+      window._enableScratchCardFlip = enableScratchCardFlip;
+
+      function forceRevealScratchWrapper(wrapper, silent) {
+        const canvas = wrapper.querySelector('.scratch-canvas');
+        if (!canvas || canvas.classList.contains('done')) return;
+        canvas.classList.add('done');
+        wrapper.classList.add('revealed');
+        canvas.setAttribute('aria-hidden', 'true');
+        canvas.removeAttribute('tabindex');
+        if (wrapper._scratchResize) {
+          window.removeEventListener('resize', wrapper._scratchResize);
+          wrapper._scratchResize = null;
+        }
+        if (!silent && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) spawnConfetti(wrapper);
+        enableScratchCardFlip(wrapper);
+      }
+
+      function checkAllScratchPastDue() {
+        document.querySelectorAll('.scratch-wrapper[data-event-start]').forEach(function (wrapper) {
+          const t = wrapper.getAttribute('data-event-start');
+          if (!t) return;
+          const ms = Date.parse(t);
+          if (Number.isNaN(ms) || Date.now() < ms) return;
+          forceRevealScratchWrapper(wrapper, true);
+        });
+      }
+
+      function initCard(wrapper) {
+        const canvas = wrapper.querySelector('.scratch-canvas');
+        const reveal = wrapper.querySelector('.scratch-reveal');
+        const idx = parseInt(wrapper.dataset.index) || 0;
+        const ctx = canvas.getContext('2d');
+        canvas.setAttribute('role', 'img');
+        canvas.setAttribute('tabindex', '0');
+        const hi = window._scratchLang === 'hi';
+        canvas.setAttribute('aria-label', hi ? 'कार्ड खरोंचकर विवरण देखें' : 'Scratch to reveal event details');
+        const startStr = wrapper.getAttribute('data-event-start');
+        const startMs = startStr ? Date.parse(startStr) : NaN;
+        const isPastAtInit = !Number.isNaN(startMs) && Date.now() >= startMs;
+        function resize() {
+          const r = reveal.getBoundingClientRect();
+          canvas.width = r.width || wrapper.offsetWidth || 180;
+          canvas.height = r.height || 185;
+          if (!canvas.classList.contains('done')) drawCover(ctx, canvas, idx);
+        }
+        wrapper._scratchResize = resize;
+        function reveal_() {
+          forceRevealScratchWrapper(wrapper, false);
+        }
+        if (isPastAtInit) {
+          forceRevealScratchWrapper(wrapper, true);
+        }
+        resize();
+        if (!isPastAtInit) {
+          window.addEventListener('resize', resize);
+          let scratching = false, totalPx = 0;
+          function getPos(e) { const r = canvas.getBoundingClientRect(); const s = e.touches ? e.touches[0] : e; return { x: (s.clientX - r.left) * (canvas.width / r.width), y: (s.clientY - r.top) * (canvas.height / r.height) }; }
+          function scratch(x, y) {
+            if (canvas.classList.contains('done')) return;
+            ctx.save(); ctx.globalCompositeOperation = 'destination-out'; ctx.globalAlpha = 1; ctx.beginPath(); ctx.arc(x, y, 24, 0, Math.PI * 2); ctx.fill(); ctx.restore();
+            if (++totalPx % 8 === 0) check();
+          }
+          function check() {
+            if (canvas.classList.contains('done')) return;
+            const d = ctx.getImageData(0, 0, canvas.width, canvas.height).data;
+            let c = 0; for (let i = 3; i < d.length; i += 4)if (d[i] < 128) c++;
+            if (c / (canvas.width * canvas.height) >= 0.42) reveal_();
+          }
+          canvas.addEventListener('mousedown', e => { scratching = true; const p = getPos(e); scratch(p.x, p.y); });
+          canvas.addEventListener('mousemove', e => { if (!scratching) return; const p = getPos(e); scratch(p.x, p.y); });
+          canvas.addEventListener('mouseup', () => scratching = false);
+          canvas.addEventListener('mouseleave', () => scratching = false);
+          canvas.addEventListener('touchstart', e => { e.preventDefault(); scratching = true; const p = getPos(e); scratch(p.x, p.y); }, { passive: false });
+          canvas.addEventListener('touchmove', e => { e.preventDefault(); if (!scratching) return; const p = getPos(e); scratch(p.x, p.y); }, { passive: false });
+          canvas.addEventListener('touchend', () => scratching = false);
+        }
+      }
+
+      function initAll() {
+        if (typeof window.applyWeddingEventScheduleToDom === 'function') window.applyWeddingEventScheduleToDom();
+        document.querySelectorAll('.scratch-wrapper').forEach(initCard);
+        setInterval(checkAllScratchPastDue, 60000);
+        document.addEventListener('visibilitychange', function () {
+          if (document.visibilityState === 'visible') checkAllScratchPastDue();
+        });
+      }
+      if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initAll);
+      else initAll();
+    })();
+
+    // ── Closing carousel: image1.webp (else .jpg), image2… under images/carousel/; stop at first miss ──
+    (function initCountdownCarousel() {
+      var CAROUSEL_MAX = 24;
+      var ADVANCE_MS = 1500;
+      var wrap = document.getElementById('countdown-carousel');
+      var viewportEarly = document.getElementById('countdown-carousel-viewport');
+      if (!wrap || !viewportEarly) return;
+
+      function tryImage(src) {
+        return new Promise(function (resolve) {
+          var im = new Image();
+          im.onload = function () { resolve(true); };
+          im.onerror = function () { resolve(false); };
+          im.src = src;
+        });
+      }
+
+      function collectUrls() {
+        function trySlot(i) {
+          var webp = 'images/carousel/image' + i + '.webp';
+          var jpg = 'images/carousel/image' + i + '.jpg';
+          return tryImage(webp).then(function (ok) {
+            if (ok) return webp;
+            return tryImage(jpg).then(function (ok2) {
+              return ok2 ? jpg : null;
+            });
+          });
+        }
+        var BATCH = 12;
+        var firstIdx = [];
+        for (var b = 1; b <= BATCH && b <= CAROUSEL_MAX; b++) firstIdx.push(b);
+        return Promise.all(firstIdx.map(function (i) { return trySlot(i); })).then(function (results) {
+          var urls = [];
+          for (var k = 0; k < results.length; k++) {
+            if (!results[k]) break;
+            urls.push(results[k]);
+          }
+          if (urls.length < BATCH) return urls;
+          function step(index, acc) {
+            if (index > CAROUSEL_MAX) return Promise.resolve(acc);
+            return trySlot(index).then(function (src) {
+              if (!src) return acc;
+              acc.push(src);
+              return step(index + 1, acc);
+            });
+          }
+          return step(BATCH + 1, urls);
+        });
+      }
+
+      function start(urls) {
+        if (!urls.length) return;
+        var viewport = document.getElementById('countdown-carousel-viewport');
+        if (!viewport) return;
+        var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        var n = urls.length;
+        var advanceT = null;
+        var hoverPause = false;
+        var busy = false;
+        var pos = 0;
+        var idx = 0;
+        var settleTimer = null;
+        var advanceCycleDone = false;
+
+        viewport.innerHTML = '';
+
+        function buildSlide(src, j, isDup) {
+          var slide = document.createElement('div');
+          slide.className = 'cd-carousel-slide' + (isDup ? ' cd-carousel-slide--dup' : '');
+          if (isDup) {
+            slide.setAttribute('aria-hidden', 'true');
+            slide.setAttribute('role', 'presentation');
+          } else {
+            slide.setAttribute('role', 'group');
+            slide.setAttribute('aria-roledescription', 'slide');
+            slide.setAttribute('aria-label', 'Photo ' + (j + 1) + ' of ' + n);
+          }
+          var img = document.createElement('img');
+          img.src = src;
+          img.alt = '';
+          var eagerHead = !isDup && j < 3;
+          img.loading = eagerHead ? 'eager' : 'lazy';
+          img.decoding = 'async';
+          if (eagerHead && 'fetchPriority' in img) img.fetchPriority = j === 0 ? 'high' : 'auto';
+          slide.appendChild(img);
+          return slide;
+        }
+
+        if (n < 2) {
+          viewport.appendChild(buildSlide(urls[0], 0, false));
+          wrap.removeAttribute('hidden');
+          return;
+        }
+
+        var total = n + 1;
+        viewport.style.setProperty('--cd-total', String(total));
+        viewport.classList.add('cd-carousel-viewport--transform');
+
+        var track = document.createElement('div');
+        track.className = 'cd-carousel-track';
+        track.style.width = total * 100 + '%';
+
+        urls.forEach(function (src, j) {
+          var s = buildSlide(src, j, false);
+          s.style.flex = '0 0 ' + 100 / total + '%';
+          track.appendChild(s);
+        });
+        var dup = buildSlide(urls[0], 0, true);
+        dup.style.flex = '0 0 ' + 100 / total + '%';
+        track.appendChild(dup);
+
+        viewport.appendChild(track);
+
+        var txEase = 'transform 0.55s cubic-bezier(0.25, 0.46, 0.45, 0.94)';
+
+        function setTransformPos(i, animate) {
+          var pct = (i * 100) / total;
+          track.style.transition = animate && !reduced ? txEase : 'none';
+          track.style.transform = 'translate3d(-' + pct + '%, 0, 0)';
+        }
+
+        function clearSettleTimer() {
+          if (settleTimer) {
+            clearTimeout(settleTimer);
+            settleTimer = null;
+          }
+        }
+
+        function onAdvanceComplete() {
+          if (advanceCycleDone) return;
+          advanceCycleDone = true;
+          clearSettleTimer();
+          track.removeEventListener('transitionend', onTransitionEnd);
+          if (pos === n) {
+            pos = 0;
+            idx = 0;
+            track.style.transition = 'none';
+            track.style.transform = 'translate3d(0, 0, 0)';
+            void track.offsetHeight;
+            if (!reduced) track.style.transition = txEase;
+          }
+          busy = false;
+          scheduleAdvance();
+        }
+
+        function onTransitionEnd(e) {
+          if (e.target !== track || e.propertyName !== 'transform') return;
+          onAdvanceComplete();
+        }
+
+        function scheduleAdvance() {
+          clearTimeout(advanceT);
+          if (n < 2) return;
+          advanceT = setTimeout(function tick() {
+            if (hoverPause || document.visibilityState !== 'visible') {
+              advanceT = setTimeout(tick, 180);
+              return;
+            }
+            if (busy) {
+              advanceT = setTimeout(tick, 120);
+              return;
+            }
+            stepForward();
+          }, ADVANCE_MS);
+        }
+
+        function stepForward() {
+          if (n < 2 || busy) return;
+          busy = true;
+          advanceCycleDone = false;
+          clearTimeout(advanceT);
+          clearSettleTimer();
+          pos += 1;
+          idx = pos < n ? pos : 0;
+          setTransformPos(pos, true);
+          track.addEventListener('transitionend', onTransitionEnd);
+          settleTimer = setTimeout(onAdvanceComplete, reduced ? 120 : 800);
+        }
+
+        wrap.addEventListener('mouseenter', function () { hoverPause = true; });
+        wrap.addEventListener('mouseleave', function () { hoverPause = false; });
+        document.addEventListener('visibilitychange', function () {
+          if (document.visibilityState === 'visible' && n >= 2) scheduleAdvance();
+        });
+
+        wrap.removeAttribute('hidden');
+        pos = 0;
+        idx = 0;
+        setTransformPos(0, false);
+        requestAnimationFrame(function () {
+          requestAnimationFrame(function () {
+            busy = false;
+            scheduleAdvance();
+          });
+        });
+      }
+
+      function run() {
+        collectUrls().then(start);
+      }
+      if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run);
+      else run();
+    })();
+
+    // ── COUNTDOWN → COUNT-UP + FIREWORKS for 300s after WEDDING_TARGET_TIME ──
+    (function () {
+      const target = new Date(window.WEDDING_TARGET_TIME || '2026-05-07T00:00:00+05:30').getTime();
+      const FIREWORKS_WINDOW_MS = 300000;
+      const fireworksEnd = target + FIREWORKS_WINDOW_MS;
+      const elDays = document.getElementById('cd-days');
+      const elHours = document.getElementById('cd-hours');
+      const elMins = document.getElementById('cd-mins');
+      const elSecs = document.getElementById('cd-secs');
+      const cdSection = document.getElementById('countdown-section');
+      const cdBox = document.getElementById('hero-countdown');
+      const fwColors = ['#E8C068', '#F0A500', '#E8631A', '#FFF8E8', '#D4526A', '#9B1C2E', '#C9922A', '#FF7A45', '#FFE566', '#FFD080'];
+      function setCountdownAria() {
+        if (!cdBox || !cdSection) return;
+        const since = cdSection.classList.contains('mode-since');
+        const hi = window._scratchLang === 'hi';
+        cdBox.setAttribute('aria-label', since
+          ? (hi ? 'विवाह के बाद बीता समय' : 'Time elapsed since the wedding day')
+          : (hi ? 'विवाह तक उलटी गिनती' : 'Countdown to the wedding day'));
+      }
+      window._refreshCountdownAria = setCountdownAria;
+
+      function pad(n) { return String(n).padStart(2, '0'); }
+
+      function pushSpark(overlay, x, y, ang, dist, colors) {
+        const spark = document.createElement('span');
+        spark.className = 'fw-spark';
+        const c = colors[Math.floor(Math.random() * colors.length)];
+        spark.style.left = x + 'px';
+        spark.style.top = y + 'px';
+        spark.style.color = c;
+        spark.style.background = c;
+        spark.style.setProperty('--fw-dx', (Math.cos(ang) * dist).toFixed(1) + 'px');
+        spark.style.setProperty('--fw-dy', (Math.sin(ang) * dist).toFixed(1) + 'px');
+        spark.style.setProperty('--fw-sp-dur', (0.68 + Math.random() * 0.55) + 's');
+        spark.style.setProperty('--fw-sw', (2.5 + Math.random() * 5.5) + 'px');
+        overlay.appendChild(spark);
+        setTimeout(function () { spark.remove(); }, 2100);
+      }
+
+      function spawnBurst(overlay, x, y, colors) {
+        const nOut = 72;
+        for (let i = 0; i < nOut; i++) {
+          const ang = (Math.PI * 2 * i) / nOut + (Math.random() - 0.5) * 0.6;
+          const dist = 70 + Math.random() * 165;
+          pushSpark(overlay, x, y, ang, dist, colors);
+        }
+        const nIn = 48;
+        for (let i = 0; i < nIn; i++) {
+          const ang = (Math.PI * 2 * i) / nIn + Math.PI / nIn + (Math.random() - 0.5) * 0.75;
+          const dist = 28 + Math.random() * 95;
+          pushSpark(overlay, x, y, ang, dist, colors);
+        }
+      }
+
+      function fireRocket(overlay, colors) {
+        const leftPct = 5 + Math.random() * 90;
+        const apexVh = 30 + Math.random() * 42;
+        const dur = 0.72 + Math.random() * 0.38;
+        const col = colors[Math.floor(Math.random() * colors.length)];
+        const rocket = document.createElement('span');
+        rocket.className = 'fw-rocket';
+        rocket.style.setProperty('--fw-left', leftPct + '%');
+        rocket.style.setProperty('--fw-apex', apexVh + 'vh');
+        rocket.style.setProperty('--fw-dur', dur + 's');
+        rocket.style.color = col;
+        rocket.style.background = 'linear-gradient(180deg, #fffef5 0%, ' + col + ' 45%, rgba(40,12,8,0.2) 100%)';
+        overlay.appendChild(rocket);
+        rocket.addEventListener('animationend', function (e) {
+          if (!e.animationName || e.animationName.indexOf('fwRocket') === -1) return;
+          const o = overlay.getBoundingClientRect();
+          const r = rocket.getBoundingClientRect();
+          const x = r.left + r.width / 2 - o.left;
+          const y = r.top - o.top;
+          rocket.remove();
+          spawnBurst(overlay, x, y, colors);
+        }, { once: true });
+      }
+
+      let fireworksLoopId = null;
+      /** Rockets from target time through target + FIREWORKS_WINDOW_MS (one chain; idempotent start). */
+      function startFireworksWindowIfNeeded() {
+        if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        const now = Date.now();
+        if (now < target || now >= fireworksEnd) return;
+        if (fireworksLoopId !== null) return;
+        const overlay = document.getElementById('fireworks-overlay');
+        if (!overlay) return;
+        function scheduleNext() {
+          fireworksLoopId = null;
+          const n = Date.now();
+          if (n < target || n >= fireworksEnd) return;
+          fireRocket(overlay, fwColors);
+          if (Math.random() > 0.55) {
+            setTimeout(function () { fireRocket(overlay, fwColors); }, 180 + Math.random() * 320);
+          }
+          fireworksLoopId = setTimeout(scheduleNext, 420 + Math.random() * 1400);
+        }
+        scheduleNext();
+      }
+
+      function tick(el, val) {
+        if (el.textContent !== val) {
+          el.classList.remove('tick');
+          void el.offsetWidth; // reflow
+          el.textContent = val;
+          el.classList.add('tick');
+          setTimeout(() => el.classList.remove('tick'), 220);
+        }
+      }
+
+      function update() {
+        const now = Date.now();
+        const diff = target - now;
+        if (diff <= 0) {
+          if (cdSection) cdSection.classList.add('mode-since');
+          const elapsed = now - target;
+          const d = Math.floor(elapsed / 86400000);
+          const h = Math.floor((elapsed % 86400000) / 3600000);
+          const m = Math.floor((elapsed % 3600000) / 60000);
+          const s = Math.floor((elapsed % 60000) / 1000);
+          tick(elDays, String(d));
+          tick(elHours, pad(h));
+          tick(elMins, pad(m));
+          tick(elSecs, pad(s));
+          setCountdownAria();
+          startFireworksWindowIfNeeded();
+          return;
+        }
+        if (cdSection) cdSection.classList.remove('mode-since');
+        setCountdownAria();
+        const d = Math.floor(diff / 86400000);
+        const h = Math.floor((diff % 86400000) / 3600000);
+        const m = Math.floor((diff % 3600000) / 60000);
+        const s = Math.floor((diff % 60000) / 1000);
+        tick(elDays, pad(d));
+        tick(elHours, pad(h));
+        tick(elMins, pad(m));
+        tick(elSecs, pad(s));
+      }
+
+      const countdownTimer = setInterval(update, 1000);
+      update();
+    })();
+
+
+    window._scratchLang = 'en';
+
+    (function initInviteMusic() {
+      const audio = document.getElementById('invite-music');
+      const btn = document.getElementById('btn-music');
+      if (!audio || !btn) return;
+      var inviteMusicVol = 0.2;
+      audio.volume = inviteMusicVol;
+      audio.muted = false;
+
+      function revealMusicControlOnce() {
+        var mc = document.getElementById('music-control');
+        if (!mc || mc.classList.contains('music-control-revealed')) return;
+        mc.classList.add('music-control-revealed');
+        mc.removeAttribute('inert');
+        mc.removeAttribute('aria-hidden');
+        btn.removeAttribute('tabindex');
+      }
+
+      /* Playback only from the music button — no scroll/touch/load/visibility autoplay. */
+      revealMusicControlOnce();
+
+      function syncMusicUi() {
+        const hi = window._scratchLang === 'hi';
+        const startL = hi ? btn.getAttribute('data-aria-start-hi') : btn.getAttribute('data-aria-start-en');
+        const muteL = hi ? btn.getAttribute('data-aria-mute-hi') : btn.getAttribute('data-aria-mute-en');
+        const unmuteL = hi ? btn.getAttribute('data-aria-unmute-hi') : btn.getAttribute('data-aria-unmute-en');
+        if (audio.paused) {
+          btn.classList.remove('sound-on');
+          btn.classList.add('music-muted');
+          btn.setAttribute('aria-label', startL || '');
+          btn.setAttribute('aria-pressed', 'false');
+          return;
+        }
+        const audible = !audio.muted;
+        if (audible) {
+          btn.classList.add('sound-on');
+          btn.classList.remove('music-muted');
+        } else {
+          btn.classList.remove('sound-on');
+          btn.classList.add('music-muted');
+        }
+        btn.setAttribute('aria-label', audible ? (muteL || '') : (unmuteL || ''));
+        btn.setAttribute('aria-pressed', String(!audible));
+      }
+      window._refreshMusicButtonAria = syncMusicUi;
+
+      btn.addEventListener('click', function () {
+        audio.volume = Math.min(audio.volume || inviteMusicVol, inviteMusicVol);
+        if (audio.paused) {
+          audio.muted = false;
+          var pb = audio.play();
+          if (pb !== undefined) pb.then(function () { syncMusicUi(); }).catch(function () { syncMusicUi(); });
+          else syncMusicUi();
+          return;
+        }
+        audio.muted = !audio.muted;
+        syncMusicUi();
+      });
+      audio.addEventListener('play', syncMusicUi);
+      audio.addEventListener('pause', syncMusicUi);
+      audio.addEventListener('volumechange', syncMusicUi);
+      audio.addEventListener('ended', syncMusicUi);
+      syncMusicUi();
+    })();
+
+    function setLang(lang) {
+      const isHindi = lang === 'hi';
+      const btnEn = document.getElementById('btn-en');
+      const btnHi = document.getElementById('btn-hi');
+      const live = document.getElementById('lang-live');
+      if (btnEn) { btnEn.classList.toggle('active', !isHindi); btnEn.setAttribute('aria-pressed', String(!isHindi)); }
+      if (btnHi) { btnHi.classList.toggle('active', isHindi); btnHi.setAttribute('aria-pressed', String(isHindi)); }
+      document.body.classList.toggle('hindi-mode', isHindi);
+      document.documentElement.lang = isHindi ? 'hi' : 'en';
+      window._scratchLang = lang;
+      if (live) { live.textContent = isHindi ? 'भाषा: हिंदी' : 'Language: English'; }
+      document.querySelectorAll('[data-en],[data-hi]').forEach(el => {
+        const text = isHindi ? el.getAttribute('data-hi') : el.getAttribute('data-en');
+        if (!text) return;
+        el.style.opacity = '0'; el.style.transition = 'opacity 0.22s ease';
+        setTimeout(() => { el.innerHTML = text; el.style.opacity = '1'; }, 180);
+      });
+      document.querySelectorAll('.scratch-canvas:not(.done)').forEach(canvas => {
+        canvas.setAttribute('aria-label', isHindi ? 'कार्ड खरोंचकर विवरण देखें' : 'Scratch to reveal event details');
+      });
+      document.querySelectorAll('.scratch-wrapper').forEach(wrapper => {
+        const canvas = wrapper.querySelector('.scratch-canvas');
+        if (canvas && !canvas.classList.contains('done')) { const ctx = canvas.getContext('2d'); const idx = parseInt(wrapper.dataset.index) || 0; window._redrawCover(ctx, canvas, idx); }
+      });
+      if (typeof window._refreshCountdownAria === 'function') window._refreshCountdownAria();
+      if (typeof window._refreshMusicButtonAria === 'function') window._refreshMusicButtonAria();
+      document.querySelectorAll('.scratch-wrapper').forEach(function (w) {
+        if (typeof w._syncFlipAria === 'function') w._syncFlipAria();
+      });
+      try {
+        localStorage.setItem('wedding-invite-lang', lang);
+      } catch (e) { /* private mode / quota */ }
+    }
+
+    (function initLangControls() {
+      const LANG_KEY = 'wedding-invite-lang';
+      const en = document.getElementById('btn-en');
+      const hi = document.getElementById('btn-hi');
+      if (en) { en.addEventListener('click', function () { setLang('en'); }); }
+      if (hi) { hi.addEventListener('click', function () { setLang('hi'); }); }
+      var saved = null;
+      try {
+        saved = localStorage.getItem(LANG_KEY);
+      } catch (e) { saved = null; }
+      if (saved === 'hi' || saved === 'en') setLang(saved);
+    })();
+  </script>
+</body>
+
+</html>

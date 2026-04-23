@@ -1,0 +1,10 @@
+# Deploy this folder as the Netlify site root.
+[build]
+  publish = "."
+
+# Netlify serves "/" from index.html by default. Our page has a different name,
+# so map the site root to it (200 = rewrite, URL stays clean).
+[[redirects]]
+  from = "/"
+  to = "/wedding-invite_traditional.html"
+  status = 200
