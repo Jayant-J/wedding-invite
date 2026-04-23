@@ -11,9 +11,10 @@ Static wedding invitation site (single HTML page). Netlify maps `/` to `wedding-
 
 Examples:
 
-- `https://your-site.netlify.app/?type=uj`
-- `https://your-site.netlify.app/?time=now`
-- `https://your-site.netlify.app/?type=uj&time=now`
+- `https://ujwallalove.netlify.app/`
+- `https://ujwallalove.netlify.app/?type=uj`
+- `https://ujwallalove.netlify.app/?time=now`
+- `https://ujwallalove.netlify.app/?type=uj&time=now`
 
 ### Other (developer) parameter
 
